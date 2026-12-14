@@ -1,0 +1,149 @@
+openapi: 3.1.0
+info:
+  title: OptikAnaliz API
+  version: 1.0.0
+  description: Optik Form Okuma, Psikometrik Sinav Analizi ve SMS Paylasim Platformu REST API
+servers:
+  - url: http://127.0.0.1:8000/api/v1
+    description: Local Development Server
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+security:
+  - bearerAuth: []
+paths:
+  /health:
+    get:
+      summary: Public API and DB health check
+      security: []
+      responses:
+        '200': { description: Healthy }
+  /auth/login:
+    post:
+      summary: Authenticate user and issue JWT access token + HttpOnly refresh cookie
+      security: []
+      responses:
+        '200': { description: Authenticated }
+        '401': { description: Invalid credentials }
+  /auth/refresh:
+    post:
+      summary: Rotate HttpOnly refresh token cookie and issue new access token
+      security: []
+      responses:
+        '200': { description: Refreshed }
+  /auth/logout:
+    post:
+      summary: Revoke refresh token and clear cookies
+      responses:
+        '200': { description: Logged out }
+  /auth/me:
+    get:
+      summary: Current authenticated user profile
+      responses:
+        '200': { description: Profile }
+  /dashboard/summary:
+    get:
+      summary: Role-scoped dashboard KPIs, alerts, and recent exams
+      responses:
+        '200': { description: Summary }
+  /schools:
+    get: { summary: List schools (Super Admin), responses: { '200': { description: OK } } }
+    post: { summary: Create school (Super Admin), responses: { '201': { description: Created } } }
+  /schools/{id}:
+    put: { summary: Update school branding/settings/quota, responses: { '200': { description: OK } } }
+  /academic-years:
+    get: { summary: List school academic years, responses: { '200': { description: OK } } }
+    post: { summary: Create academic year, responses: { '201': { description: Created } } }
+  /academic-years/promote:
+    post: { summary: Year-end grade promotion, responses: { '200': { description: Promoted } } }
+  /classes:
+    get: { summary: List classes with student counts, responses: { '200': { description: OK } } }
+    post: { summary: Create class/section, responses: { '201': { description: Created } } }
+  /subjects:
+    get: { summary: List subjects, responses: { '200': { description: OK } } }
+    post: { summary: Create subject, responses: { '201': { description: Created } } }
+  /teachers:
+    get: { summary: List teachers and class/subject assignments, responses: { '200': { description: OK } } }
+    post: { summary: Create teacher account, responses: { '201': { description: Created } } }
+  /students:
+    get: { summary: Paginated/searchable student list, responses: { '200': { description: OK } } }
+    post: { summary: Create student, responses: { '201': { description: Created } } }
+  /outcomes:
+    get: { summary: Search MEB outcomes, responses: { '200': { description: OK } } }
+    post: { summary: Create MEB outcome, responses: { '201': { description: Created } } }
+  /import/template:
+    get: { summary: Download Excel import template (.xlsx), responses: { '200': { description: XLSX binary } } }
+  /import/preview:
+    post: { summary: Upload Excel/CSV and preview per-row validation errors, responses: { '200': { description: Preview } } }
+  /import/commit:
+    post: { summary: Commit validated import rows, responses: { '200': { description: Imported } } }
+  /templates:
+    get: { summary: List optical form JSON templates, responses: { '200': { description: OK } } }
+    post: { summary: Create custom school form template, responses: { '201': { description: Created } } }
+  /templates/{id}/pdf:
+    get: { summary: Generate print-ready A4 optical form PDF, responses: { '200': { description: PDF binary } } }
+  /exams:
+    get: { summary: List school exams, responses: { '200': { description: OK } } }
+    post: { summary: Create exam with sections, booklets, classes and open-ended items, responses: { '201': { description: Created } } }
+  /exams/{id}:
+    get: { summary: Detailed exam with questions, booklets and sections, responses: { '200': { description: OK } } }
+    put: { summary: Update exam metadata/status, responses: { '200': { description: OK } } }
+  /exams/{id}/answer-key:
+    put: { summary: Save answer key, booklet permutations and outcome mappings, responses: { '200': { description: OK } } }
+  /exams/{id}/questions/{q}/cancel:
+    post: { summary: Cancel/uncancel question across booklets and recalculate scores, responses: { '200': { description: OK } } }
+  /exams/{id}/uploads:
+    post: { summary: Upload optical sheet JPG/PNG/PDF (magic-byte validated), responses: { '201': { description: Created } } }
+  /uploads/{id}/file:
+    get: { summary: Stream tenant-protected upload file, responses: { '200': { description: Binary } } }
+  /exams/{id}/results/bulk:
+    post: { summary: Persist OMR batch output, flag duplicates/issues and score, responses: { '201': { description: Created } } }
+  /results/{id}/answers:
+    put: { summary: Reviewer correction with audit log and recalculation, responses: { '200': { description: OK } } }
+  /results/{id}/open-ended:
+    put: { summary: Save open-ended written scores and recalculate, responses: { '200': { description: OK } } }
+  /exams/{id}/recalculate:
+    post: { summary: Trigger full exam scoring and rank recalculation, responses: { '200': { description: OK } } }
+  /exams/{id}/analysis/questions:
+    get: { summary: Question psychometric analysis (p, D, r_pb, distractors, class heatmap, key alerts), responses: { '200': { description: OK } } }
+  /exams/{id}/analysis/classes:
+    get: { summary: Class/school histogram, bell curve, KR-20/SEM, outcomes, risk list, anonymous mode, responses: { '200': { description: OK } } }
+  /exams/{id}/analysis/students/{studentId}:
+    get: { summary: Detailed student report card, radar nets, critical mistakes, comments, trend, responses: { '200': { description: OK } } }
+  /analysis/combined:
+    get: { summary: Multi-exam combined report card, responses: { '200': { description: OK } } }
+  /exams/{id}/share/generate:
+    post: { summary: Generate secure hashed short share links and publish exam, responses: { '201': { description: Created } } }
+  /sms/preview:
+    post: { summary: Preview KVKK-safe SMS batch with parts and cost calculation, responses: { '200': { description: OK } } }
+  /sms/send:
+    post: { summary: Enqueue and dispatch SMS batch, responses: { '200': { description: OK } } }
+  /sms/logs:
+    get: { summary: View masked SMS delivery logs, responses: { '200': { description: OK } } }
+  /webhooks/sms/dlr:
+    post:
+      summary: Delivery report webhook
+      security: []
+      responses:
+        '200': { description: OK }
+  /public/s/{code}:
+    get:
+      summary: Unauthenticated mobile-friendly student result page (rate-limited, noindex)
+      security: []
+      responses:
+        '200': { description: Result or verification gate }
+  /exams/{id}/export/excel:
+    get: { summary: Download 3-sheet Excel analysis workbook (.xlsx), responses: { '200': { description: XLSX binary } } }
+  /exams/{id}/export/pdf:
+    get: { summary: Download single QR PDF (?student_id=), class list PDF (?mode=class_list), or bulk ZIP, responses: { '200': { description: PDF or ZIP binary } } }
+  /audit-logs:
+    get: { summary: View tenant audit logs, responses: { '200': { description: OK } } }
+  /kvkk/anonymize/{studentId}:
+    post: { summary: Anonymize student PII and revoke share links, responses: { '200': { description: OK } } }
+  /system/health:
+    get: { summary: System health metrics, responses: { '200': { description: OK } } }
+  /system/backup:
+    post: { summary: Create school JSON snapshot backup, responses: { '201': { description: Created } } }

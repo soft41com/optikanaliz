@@ -1,0 +1,100 @@
+CREATE TABLE IF NOT EXISTS uploads (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    school_id BIGINT UNSIGNED NOT NULL,
+    exam_id BIGINT UNSIGNED NOT NULL,
+    original_name VARCHAR(255) NOT NULL,
+    stored_path VARCHAR(255) NOT NULL,
+    mime VARCHAR(100) NOT NULL,
+    file_size BIGINT UNSIGNED NOT NULL DEFAULT 0,
+    page_count INT UNSIGNED NOT NULL DEFAULT 1,
+    status ENUM('uploaded', 'processing', 'needs_review', 'completed', 'failed') NOT NULL DEFAULT 'uploaded',
+    uploaded_by BIGINT UNSIGNED NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_uploads_school_exam (school_id, exam_id),
+    CONSTRAINT fk_uploads_school FOREIGN KEY (school_id) REFERENCES schools(id) ON DELETE CASCADE,
+    CONSTRAINT fk_uploads_exam FOREIGN KEY (exam_id) REFERENCES exams(id) ON DELETE CASCADE,
+    CONSTRAINT fk_uploads_user FOREIGN KEY (uploaded_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS exam_results (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    school_id BIGINT UNSIGNED NOT NULL,
+    exam_id BIGINT UNSIGNED NOT NULL,
+    student_id BIGINT UNSIGNED NULL,
+    raw_student_no VARCHAR(32) NULL,
+    booklet_id BIGINT UNSIGNED NULL,
+    upload_id BIGINT UNSIGNED NULL,
+    page_no INT UNSIGNED NOT NULL DEFAULT 1,
+    correct_count SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+    wrong_count SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+    blank_count SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+    net DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+    open_ended_score DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+    score DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+    rank_school INT UNSIGNED NULL,
+    rank_class INT UNSIGNED NULL,
+    percentile DECIMAL(5,2) NULL,
+    confidence_avg DECIMAL(5,4) NOT NULL DEFAULT 1.0000,
+    quality_json JSON NULL,
+    needs_review TINYINT(1) NOT NULL DEFAULT 0,
+    is_duplicate TINYINT(1) NOT NULL DEFAULT 0,
+    reviewed_by BIGINT UNSIGNED NULL,
+    reviewed_at TIMESTAMP NULL DEFAULT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_exam_results_exam_student (exam_id, student_id),
+    INDEX idx_exam_results_school_exam (school_id, exam_id),
+    INDEX idx_exam_results_review (exam_id, needs_review),
+    CONSTRAINT fk_exam_results_school FOREIGN KEY (school_id) REFERENCES schools(id) ON DELETE CASCADE,
+    CONSTRAINT fk_exam_results_exam FOREIGN KEY (exam_id) REFERENCES exams(id) ON DELETE CASCADE,
+    CONSTRAINT fk_exam_results_student FOREIGN KEY (student_id) REFERENCES students(id) ON DELETE SET NULL,
+    CONSTRAINT fk_exam_results_booklet FOREIGN KEY (booklet_id) REFERENCES exam_booklets(id) ON DELETE SET NULL,
+    CONSTRAINT fk_exam_results_upload FOREIGN KEY (upload_id) REFERENCES uploads(id) ON DELETE SET NULL,
+    CONSTRAINT fk_exam_results_reviewer FOREIGN KEY (reviewed_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS exam_answers (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    result_id BIGINT UNSIGNED NOT NULL,
+    q_no SMALLINT UNSIGNED NOT NULL,
+    base_q_no SMALLINT UNSIGNED NOT NULL,
+    marked_option VARCHAR(20) NULL,
+    state ENUM('MARKED', 'BLANK', 'MULTI', 'UNCERTAIN') NOT NULL DEFAULT 'BLANK',
+    is_correct TINYINT(1) NULL DEFAULT NULL,
+    confidence DECIMAL(5,4) NOT NULL DEFAULT 1.0000,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_exam_answers_result_q (result_id, q_no),
+    INDEX idx_exam_answers_base_correct (base_q_no, is_correct),
+    CONSTRAINT fk_exam_answers_result FOREIGN KEY (result_id) REFERENCES exam_results(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS open_ended_scores (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    result_id BIGINT UNSIGNED NOT NULL,
+    question_label VARCHAR(50) NOT NULL,
+    max_points DECIMAL(8,2) NOT NULL DEFAULT 10.00,
+    earned_points DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+    graded_by BIGINT UNSIGNED NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_open_ended_result_label (result_id, question_label),
+    CONSTRAINT fk_open_ended_result FOREIGN KEY (result_id) REFERENCES exam_results(id) ON DELETE CASCADE,
+    CONSTRAINT fk_open_ended_grader FOREIGN KEY (graded_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS analysis_cache (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    school_id BIGINT UNSIGNED NOT NULL,
+    exam_id BIGINT UNSIGNED NOT NULL,
+    cache_key VARCHAR(120) NOT NULL,
+    payload_json LONGTEXT NOT NULL,
+    calculated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_analysis_cache_exam_key (exam_id, cache_key),
+    INDEX idx_analysis_cache_school (school_id),
+    CONSTRAINT fk_analysis_cache_school FOREIGN KEY (school_id) REFERENCES schools(id) ON DELETE CASCADE,
+    CONSTRAINT fk_analysis_cache_exam FOREIGN KEY (exam_id) REFERENCES exams(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

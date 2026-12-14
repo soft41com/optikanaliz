@@ -1,0 +1,34 @@
+# Environment
+.env
+backend/.env
+frontend/.env.local
+
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/dev-dist/
+
+# Storage & runtime
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/uploads/.htaccess
+backend/storage/reports/*
+!backend/storage/reports/.gitkeep
+backend/storage/backups/*
+!backend/storage/backups/.gitkeep
+backend/storage/logs/*
+!backend/storage/logs/.gitkeep
+backend/storage/cache/*
+!backend/storage/cache/.gitkeep
+
+# IDE, Tests & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.phpunit.result.cache
+backend/.phpunit.cache/

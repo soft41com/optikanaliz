@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+    <php>
+        <env name="APP_ENV" value="testing" force="true"/>
+    </php>
+    <testsuites>
+        <testsuite name="OptikAnaliz Backend Tests">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>

@@ -1,0 +1,59 @@
+{
+  "app": {
+    "name": "OptikAnaliz",
+    "tagline": "Optik Form Okuma ve Detaylı Sınav Analiz Platformu"
+  },
+  "roles": {
+    "super_admin": "Süper Admin",
+    "school_admin": "Okul Yöneticisi",
+    "teacher": "Öğretmen",
+    "student": "Öğrenci",
+    "parent": "Veli"
+  },
+  "nav": {
+    "dashboard": "Kontrol Paneli",
+    "exams": "Sınavlar",
+    "templates": "Form Şablonları",
+    "students": "Öğrenciler",
+    "classes": "Sınıflar ve Dersler",
+    "outcomes": "Kazanımlar",
+    "sms": "SMS ve Paylaşım",
+    "reports": "Raporlar",
+    "schools": "Okullar",
+    "settings": "Ayarlar ve KVKK"
+  },
+  "auth": {
+    "loginTitle": "Hesabınıza Giriş Yapın",
+    "loginSubtitle": "Telefon numaranız ve parolanızla okul sınav analiz paneline erişin.",
+    "phone": "Telefon Numarası",
+    "email": "E-posta Adresi",
+    "password": "Parola",
+    "signIn": "Giriş Yap",
+    "signingIn": "Giriş yapılıyor...",
+    "logout": "Çıkış Yap",
+    "demoAccounts": "Hızlı Demo Girişi (Telefon No)"
+  },
+  "dashboard": {
+    "welcome": "Hoş geldiniz",
+    "studentsCount": "Kayıtlı Öğrenci",
+    "classesCount": "Aktif Sınıf",
+    "examsCount": "Toplam Sınav",
+    "pendingReviews": "Doğrulama Bekleyen",
+    "schoolsCount": "Kayıtlı Okul",
+    "usersCount": "Toplam Kullanıcı",
+    "recentExams": "Son Sınavlar",
+    "noExamsYet": "Henüz oluşturulmuş bir sınav bulunmuyor.",
+    "alerts": "Uyarılar ve Bildirimler",
+    "noAlerts": "Şu an dikkatinizi gerektiren bir uyarı yok.",
+    "quickActions": "Hızlı İşlemler",
+    "linkedStudents": "Bağlı Öğrenciler"
+  },
+  "common": {
+    "darkMode": "Koyu Tema",
+    "lightMode": "Açık Tema",
+    "loading": "Yükleniyor...",
+    "forbiddenTitle": "Erişim Yetkiniz Yok",
+    "forbiddenMessage": "Bu sayfayı görüntülemek için gerekli yetkiye sahip değilsiniz.",
+    "backToDashboard": "Kontrol Paneline Dön"
+  }
+}
