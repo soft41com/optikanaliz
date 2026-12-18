@@ -13,7 +13,7 @@ const ui = useUiStore()
 
 const templates = ref([])
 const loading = ref(true)
-const activeCategory = ref('ALL') // ALL | LGS | TYT | AYT | OTHER
+const activeCategory = ref('ALL') // ALL | LGS | TYT | AYT | KPSS | OTHER
 const editorOpen = ref(false)
 const saving = ref(false)
 const downloadingId = ref(null)
@@ -69,6 +69,7 @@ function getExamType(tpl) {
   if (code.startsWith('LGS')) return 'LGS'
   if (code.startsWith('TYT')) return 'TYT'
   if (code.startsWith('AYT')) return 'AYT'
+  if (code.startsWith('KPSS')) return 'KPSS'
   return 'GENEL'
 }
 
@@ -92,13 +93,14 @@ const badgeStyle = {
   LGS: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800',
   TYT: 'bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300 border-brand-200 dark:border-brand-800',
   AYT: 'bg-violet-100 text-violet-800 dark:bg-violet-950/80 dark:text-violet-300 border-violet-200 dark:border-violet-800',
+  KPSS: 'bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border-amber-200 dark:border-amber-800',
   GENEL: 'bg-sky-100 text-sky-800 dark:bg-sky-950/80 dark:text-sky-300 border-sky-200 dark:border-sky-800',
 }
 
 const filteredTemplates = computed(() => {
   if (activeCategory.value === 'ALL') return templates.value
   if (activeCategory.value === 'OTHER') {
-    return templates.value.filter((t) => !['LGS', 'TYT', 'AYT'].includes(getExamType(t)))
+    return templates.value.filter((t) => !['LGS', 'TYT', 'AYT', 'KPSS'].includes(getExamType(t)))
   }
   return templates.value.filter((t) => getExamType(t) === activeCategory.value)
 })
@@ -468,6 +470,7 @@ onUnmounted(() => {
           { id: 'LGS', label: 'LGS (90 Soru · 4 Şık)' },
           { id: 'TYT', label: 'TYT (120 Soru · 5 Şık)' },
           { id: 'AYT', label: 'AYT (160 Soru · 5 Şık)' },
+          { id: 'KPSS', label: 'KPSS (120 Soru · 5 Şık)' },
           { id: 'OTHER', label: 'Standart / Özel' },
         ]"
         :key="cat.id"
@@ -508,6 +511,7 @@ onUnmounted(() => {
           <option value="LGS">LGS</option>
           <option value="TYT">TYT</option>
           <option value="AYT">AYT</option>
+          <option value="KPSS">KPSS</option>
           <option value="ozel">Özel</option>
         </select>
       </div>

@@ -135,4 +135,74 @@ final class TemplatePermissionsTest extends TestCase
             }
         }
     }
+
+    public function testKpssSystemTemplateExistsAndGeneratesPrintablePdf(): void
+    {
+        $schoolToken = $this->tokenForPhone('05000000002');
+        $listRes = $this->makeApp()->handle(new Request('GET', '/api/v1/templates', [], ['authorization' => "Bearer {$schoolToken}"]));
+        $this->assertSame(200, $listRes->getStatus());
+
+        $kpssList = array_values(array_filter(
+            $listRes->getBody()['data'],
+            static fn ($t) => ($t['code'] ?? '') === 'kpss-120q-v1'
+        ));
+        $this->assertCount(1, $kpssList);
+        $kpss = $kpssList[0];
+        $this->assertSame(1, (int) $kpss['is_system']);
+        $this->assertSame('KPSS', $kpss['definition']['examType'] ?? null);
+        $this->assertSame(120, (int) ($kpss['definition']['questionCount'] ?? 0));
+
+        $ansField = array_values(array_filter(
+            $kpss['definition']['fields'] ?? [],
+            static fn ($f) => ($f['type'] ?? '') === 'answers'
+        ))[0] ?? null;
+        $this->assertNotNull($ansField);
+        $this->assertCount(6, $ansField['blocks'] ?? []);
+
+        $pdfRes = $this->makeApp()->handle(new Request(
+            'GET',
+            '/api/v1/templates/' . (int) $kpss['id'] . '/pdf',
+            ['exam_name' => 'KPSS Genel Yetenek - Genel Kultur Denemesi'],
+            ['authorization' => "Bearer {$schoolToken}"]
+        ));
+        $this->assertSame(200, $pdfRes->getStatus());
+        $pdf = (string) $pdfRes->getBody();
+        $this->assertStringStartsWith('%PDF-', $pdf);
+        $this->assertGreaterThan(5000, strlen($pdf));
+    }
+
+    public function testStandard100QuestionFourOptionTemplateExistsAndGeneratesPdf(): void
+    {
+        $schoolToken = $this->tokenForPhone('05000000002');
+        $listRes = $this->makeApp()->handle(new Request('GET', '/api/v1/templates', [], ['authorization' => "Bearer {$schoolToken}"]));
+        $this->assertSame(200, $listRes->getStatus());
+
+        $found = array_values(array_filter(
+            $listRes->getBody()['data'],
+            static fn ($t) => ($t['code'] ?? '') === 'std-100q-4opt-v1'
+        ));
+        $this->assertCount(1, $found);
+        $tpl = $found[0];
+        $this->assertSame(1, (int) $tpl['is_system']);
+        $this->assertSame(100, (int) ($tpl['definition']['questionCount'] ?? 0));
+
+        $ansField = array_values(array_filter(
+            $tpl['definition']['fields'] ?? [],
+            static fn ($f) => ($f['type'] ?? '') === 'answers'
+        ))[0] ?? null;
+        $this->assertNotNull($ansField);
+        $this->assertSame(['A', 'B', 'C', 'D'], $ansField['options'] ?? []);
+        $this->assertCount(4, $ansField['blocks'] ?? []);
+
+        $pdfRes = $this->makeApp()->handle(new Request(
+            'GET',
+            '/api/v1/templates/' . (int) $tpl['id'] . '/pdf',
+            ['exam_name' => 'Standart 100 Soru (4 Sikli) Deneme'],
+            ['authorization' => "Bearer {$schoolToken}"]
+        ));
+        $this->assertSame(200, $pdfRes->getStatus());
+        $pdf = (string) $pdfRes->getBody();
+        $this->assertStringStartsWith('%PDF-', $pdf);
+        $this->assertGreaterThan(5000, strlen($pdf));
+    }
 }

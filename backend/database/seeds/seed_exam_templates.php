@@ -140,6 +140,78 @@ $templates = [
             'thresholds' => ['marked' => 0.42, 'blank' => 0.18, 'doubleDiff' => 0.12],
         ],
     ],
+
+    // 4. KPSS - 120 Soru (5 Şıklı: A, B, C, D, E) - Genel Yetenek (60) + Genel Kültür (60), her ders 1'den başlar!
+    [
+        'code' => 'kpss-120q-v1',
+        'name' => 'KPSS Standart Optik Formu (120 Soru · 5 Şıklı)',
+        'definition' => [
+            'id' => 'kpss-120q-v1',
+            'examType' => 'KPSS',
+            'name' => 'KPSS Standart Optik Formu (120 Soru)',
+            'description' => 'ÖSYM KPSS Genel Yetenek – Genel Kültür uyumlu (her ders 1\'den başlar): Türkçe (1–30), Matematik (1–30), Tarih (1–27), Coğrafya (1–18), Vatandaşlık (1–9), Güncel Bilgiler (1–6).',
+            'questionCount' => 120,
+            'wrongPenaltyRatio' => 0.25,
+            'page' => ['width' => 210, 'height' => 297, 'unit' => 'mm'],
+            'anchors' => $anchors,
+            'fields' => [
+                $commonStudentField,
+                $commonBookletField,
+                [
+                    'type' => 'answers',
+                    'from' => 1,
+                    'to' => 120,
+                    'options' => ['A', 'B', 'C', 'D', 'E'],
+                    'bubbleRadius' => 1.65,
+                    'bubbleGap' => ['x' => 5.4, 'y' => 4.35],
+                    'blocks' => [
+                        ['title' => 'TÜRKÇE (GY)', 'subjectCode' => 'TRK', 'from' => 1, 'to' => 30, 'displayFrom' => 1, 'origin' => ['x' => 23, 'y' => 105]],
+                        ['title' => 'MATEMATİK (GY)', 'subjectCode' => 'MAT', 'from' => 31, 'to' => 60, 'displayFrom' => 1, 'origin' => ['x' => 69, 'y' => 105]],
+                        ['title' => 'TARİH (GK)', 'subjectCode' => 'TAR', 'from' => 61, 'to' => 87, 'displayFrom' => 1, 'origin' => ['x' => 115, 'y' => 105]],
+                        ['title' => 'COĞRAFYA (GK)', 'subjectCode' => 'COG', 'from' => 88, 'to' => 105, 'displayFrom' => 1, 'origin' => ['x' => 161, 'y' => 105]],
+                        ['title' => 'VATANDAŞLIK', 'subjectCode' => 'VAT', 'from' => 106, 'to' => 114, 'displayFrom' => 1, 'origin' => ['x' => 161, 'y' => 197]],
+                        ['title' => 'GÜNCEL BİLGİLER', 'subjectCode' => 'GUN', 'from' => 115, 'to' => 120, 'displayFrom' => 1, 'origin' => ['x' => 161, 'y' => 250]],
+                    ],
+                ],
+            ],
+            'thresholds' => ['marked' => 0.42, 'blank' => 0.18, 'doubleDiff' => 0.12],
+        ],
+    ],
+
+    // 5. Standart 100 Soru Formu (A4 · 4 Şıklı: A, B, C, D)
+    [
+        'code' => 'std-100q-4opt-v1',
+        'name' => 'Standart 100 Soru Formu (A4 · 4 Şıklı)',
+        'definition' => [
+            'id' => 'std-100q-4opt-v1',
+            'examType' => 'GENEL',
+            'name' => 'Standart 100 Soru Formu (A4 · 4 Şıklı)',
+            'description' => 'Ortaokul ve 4 şıklı genel denemeler için A4 standart 100 soruluk (4×25 blok) optik cevap formu.',
+            'questionCount' => 100,
+            'wrongPenaltyRatio' => 0.3333,
+            'page' => ['width' => 210, 'height' => 297, 'unit' => 'mm'],
+            'anchors' => $anchors,
+            'fields' => [
+                $commonStudentField,
+                $commonBookletField,
+                [
+                    'type' => 'answers',
+                    'from' => 1,
+                    'to' => 100,
+                    'options' => ['A', 'B', 'C', 'D'],
+                    'bubbleRadius' => 2.0,
+                    'bubbleGap' => ['x' => 6.4, 'y' => 6.8],
+                    'blocks' => [
+                        ['title' => 'SORULAR 1–25', 'from' => 1, 'to' => 25, 'origin' => ['x' => 28, 'y' => 105]],
+                        ['title' => 'SORULAR 26–50', 'from' => 26, 'to' => 50, 'origin' => ['x' => 74, 'y' => 105]],
+                        ['title' => 'SORULAR 51–75', 'from' => 51, 'to' => 75, 'origin' => ['x' => 120, 'y' => 105]],
+                        ['title' => 'SORULAR 76–100', 'from' => 76, 'to' => 100, 'origin' => ['x' => 166, 'y' => 105]],
+                    ],
+                ],
+            ],
+            'thresholds' => ['marked' => 0.42, 'blank' => 0.18, 'doubleDiff' => 0.12],
+        ],
+    ],
 ];
 
 foreach ($templates as $tpl) {
@@ -164,4 +236,4 @@ foreach ($templates as $tpl) {
     }
 }
 
-echo "LGS, TYT ve AYT optik form sablonlari (her ders 1'den baslayacak sekilde) guncellendi!\n";
+echo "LGS, TYT, AYT, KPSS ve Standart 100 Soru (4 Sikli) optik form sablonlari guncellendi!\n";

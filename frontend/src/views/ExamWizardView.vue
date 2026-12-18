@@ -102,6 +102,7 @@ function applyExamTypePreset(type) {
     LGS: { code: 'lgs-90q-v1', qCount: 90, wrongRatio: 0.3333, maxScore: 500 },
     TYT: { code: 'tyt-120q-v1', qCount: 120, wrongRatio: 0.25, maxScore: 500 },
     AYT: { code: 'ayt-160q-v1', qCount: 160, wrongRatio: 0.25, maxScore: 500 },
+    KPSS: { code: 'kpss-120q-v1', qCount: 120, wrongRatio: 0.25, maxScore: 100 },
   }
   const preset = presets[type]
   if (!preset) return
@@ -149,7 +150,7 @@ onMounted(async () => {
 
     const qType = typeof route.query.exam_type === 'string' ? route.query.exam_type : ''
     const qTplId = route.query.template_id ? Number(route.query.template_id) : null
-    if (['LGS', 'TYT', 'AYT'].includes(qType)) {
+    if (['LGS', 'TYT', 'AYT', 'KPSS'].includes(qType)) {
       form.value.exam_type = qType
       applyExamTypePreset(qType)
     }
