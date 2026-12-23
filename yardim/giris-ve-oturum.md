@@ -2,7 +2,7 @@
 dosya: yardim/giris-ve-oturum.md
 menu: Giriş ve Oturum Yönetimi
 rota: /login, /forbidden
-roller: super_admin, school_admin, teacher, student, parent
+roller: school_admin, teacher, student, parent
 anahtar_kelimeler: giriş, login, telefon numarası, şifre, çoklu kurum, okul seçimi, kurum değiştir, çıkış yap, oturum, lisans süresi doldu, yetkisiz erişim
 ---
 
@@ -41,25 +41,18 @@ OptikAnaliz uygulamasında oturum açma işlemi **telefon numarası** ve **şifr
 
 ---
 
-## 4. Süper Admin'in "Müdür Olarak Giriş" (Eşzamanlı Güvenli Geçiş) Özelliği
-- **Süper Admin**, **Okullar** (`/schools`) sayfasından herhangi bir okulun yöneticisi adına **"Müdür Olarak Giriş"** yapabilir.
-- Bu işlem mevcut okul müdürünün aktif oturumunu **kesinlikle sonlandırmaz**; müdür kendi cihazında çalışmaya devam ederken Süper Admin de eşzamanlı olarak ilgili okulun yönetim panelinde işlem yapabilir.
-- Ekranın üstünde sarı/mavi bir geçiş çubuğu görünür; **"Süper Admin Oturumuna Dön"** butonuna tıklandığında Süper Admin ekranına geri dönülür.
-
----
-
-## 5. Oturum Güvenliği ve Çıkış
+## 4. Oturum Güvenliği ve Çıkış
 - Oturumlar kısa ömürlü erişim belirteci (JWT) ve güvenli yenileme çerezi (HttpOnly Refresh Cookie) ile korunur; belirteç süresi dolduğunda arka planda otomatik yenilenir.
 - Çıkış yapmak için sol alt köşedeki veya profil menüsündeki **Çıkış Yap** butonuna tıklayın.
 
 ---
 
-## 6. Sık Sorulan Sorular ve Sorun Giderme
+## 5. Sık Sorulan Sorular ve Sorun Giderme
 
 - **Soru: "Telefon numarası veya şifre hatalı" uyarısı alıyorum.**
   - Telefon numaranızı başında `0` veya `+90` ile doğru yazdığınızdan ve şifrede büyük/küçük harflere dikkat ettiğinizden emin olun. Şifrenizi unuttuysanız Okul Müdürünüzden şifre yenileme veya yeni hesap tanımlaması isteyin.
 - **Soru: "Okulunuzun lisans süresi dolmuştur" hatası alıyorum, giriş yapamıyorum.**
-  - Kurumun kullanım süresi sona ermiş veya pasif duruma alınmıştır. Süper Admin'in **Okullar** sayfasından ilgili okulun lisans bitiş tarihini uzatması gerekir.
+  - Kurumun kullanım süresi sona ermiş veya pasif duruma alınmıştır. Lisans yenileme ve aktivasyon için [0 850 303 86 34](https://wa.me/908503038634) WhatsApp hattımızdan bize ulaşabilirsiniz; ekibimiz size detaylı bilgi verecektir.
 - **Soru: Bir sayfaya girdiğimde "Bu sayfaya erişim yetkiniz yok" (`/forbidden`) ekranı çıkıyor.**
   - Bulunduğunuz rol (ör. Öğretmen, Öğrenci veya Veli) o menüye yetkili değildir. Çoklu kurumunuz varsa doğru kurumda ve doğru rolde olduğunuzu kontrol edin.
 - **Soru: Çok fazla hatalı deneme yaptım, geçici olarak engellendim.**
@@ -70,5 +63,4 @@ OptikAnaliz uygulamasında oturum açma işlemi **telefon numarası** ve **şifr
 ## İlgili Yardım Dosyaları
 - [Genel Yardım ve Menü Haritası](./index.md)
 - [Kontrol Paneli](./kontrol-paneli.md)
-- [Okullar ve Lisans Yönetimi (Süper Admin)](./okullar.md)
 - [Öğrenciler ve Veli Hesapları](./ogrenciler.md)

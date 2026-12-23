@@ -2,7 +2,7 @@
 dosya: yardim/kazanimlar.md
 menu: Kazanımlar
 rota: /outcomes
-roller: super_admin, school_admin, teacher
+roller: school_admin, teacher
 anahtar_kelimeler: kazanım, meb kazanım, ösym, müfredat, sabit veri, lgs kazanım, tyt kazanım, ayt kazanım, kpss kazanım, ünite, ders, konu analizi, neden silinmiyor
 ---
 
@@ -14,7 +14,7 @@ anahtar_kelimeler: kazanım, meb kazanım, ösym, müfredat, sabit veri, lgs kaz
 ---
 
 ## 2. Kimler Erişebilir?
-- **Süper Admin (`super_admin`)**, **Okul Müdürü (`school_admin`)** ve **Öğretmen (`teacher`)** kataloğu görüntüleyebilir ve arama yapabilir.
+- **Okul Müdürü (`school_admin`)** ve **Öğretmen (`teacher`)** kataloğu görüntüleyebilir ve arama yapabilir.
 - Kazanımlar **Sabit Müfredat Verisi** olduğu için ekleme, düzenleme, silme veya Excel ile değiştirme yapılamaz.
 
 ---

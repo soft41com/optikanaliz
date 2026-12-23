@@ -176,7 +176,7 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes,
 })
 
@@ -212,7 +212,7 @@ router.onError((err, to) => {
     const key = `vite_reload_${to.fullPath}`
     if (!sessionStorage.getItem(key)) {
       sessionStorage.setItem(key, '1')
-      window.location.assign(to.fullPath)
+      window.location.assign(router.resolve(to.fullPath).href)
       return
     }
     sessionStorage.removeItem(key)

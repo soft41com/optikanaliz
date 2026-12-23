@@ -14,7 +14,7 @@ anahtar_kelimeler: ayarlar, okul profili, marka rengi, kvkk metni, eğitim yıl�
 ---
 
 ## 2. Kimler Erişebilir?
-- Bu sayfaya yalnızca **Okul Müdürü (`school_admin`)** (ve müdür olarak giriş yapan Süper Admin) erişebilir.
+- Bu sayfaya yalnızca **Okul Müdürü (`school_admin`)** erişebilir.
 
 ---
 

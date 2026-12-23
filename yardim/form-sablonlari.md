@@ -2,7 +2,7 @@
 dosya: yardim/form-sablonlari.md
 menu: Form Şablonları
 rota: /templates
-roller: super_admin, school_admin, teacher
+roller: school_admin, teacher
 anahtar_kelimeler: form şablonu, optik form, lgs şablon, tyt şablon, ayt şablon, kpss şablon, 4 şıklı, 5 şıklı, 100 soru, görsel şablon editörü, sürükle bırak, boyutlandır, pdf indir, okula özel şablon, sistem şablonu
 ---
 
@@ -15,14 +15,11 @@ anahtar_kelimeler: form şablonu, optik form, lgs şablon, tyt şablon, ayt şab
 
 ## 2. Kimler Ne Yapabilir? (Yetki Kuralları)
 
-- **Süper Admin (`super_admin`):**
-  - Oluşturduğu şablonlar **Genel Sistem Şablonu** olur ve **tüm okullar** tarafından görülüp kullanılabilir.
-  - Sistem şablonlarını yalnızca Süper Admin silebilir.
 - **Okul Müdürü (`school_admin`):**
-  - Tüm Genel Sistem Şablonlarını görüntüler, PDF indirir ve sınavlarında kullanır; ancak **sistem şablonlarını silemez**.
+  - Tüm hazır Genel Sistem Şablonlarını görüntüler, PDF indirir ve sınavlarında kullanır; ancak **hazır sistem şablonlarını silemez**.
   - **Özel Şablon Çiz** ile kendi okuluna özel şablonlar oluşturabilir ve silebilir. **Okula özel şablonları diğer okullar kesinlikle göremez.**
 - **Öğretmen (`teacher`):**
-  - Sistem şablonlarını ve kendi okulunun özel şablonlarını görüntüler, yazdırılabilir PDF indirebilir ve şablonla yeni sınav başlatabilir (şablon ekleme/silme yapamaz).
+  - Hazır sistem şablonlarını ve kendi okulunun özel şablonlarını görüntüler, yazdırılabilir PDF indirebilir ve şablonla yeni sınav başlatabilir (şablon ekleme/silme yapamaz).
 
 ---
 
@@ -71,7 +68,7 @@ Sağ üstteki **Özel Şablon Çiz** butonuna tıklayarak kendi özel optik form
 ## 5. Sık Sorulan Sorular
 
 - **Soru: Sistem şablonlarında neden Sil butonu görünmüyor?**
-  - `LGS`, `TYT`, `AYT`, `KPSS` ve Standart şablonlar tüm okulların ortak kullandığı sistem şablonlarıdır; yalnızca Süper Admin tarafından silinebilir. Okul yöneticileri kendi oluşturdukları özel şablonları silebilirler.
+  - `LGS`, `TYT`, `AYT`, `KPSS` ve Standart şablonlar tüm okulların ortak kullandığı hazır sistem şablonlarıdır ve korumalıdır. Okul yöneticileri yalnızca kendi oluşturdukları okula özel şablonları silebilirler.
 - **Soru: Oluşturduğumuz özel şablonu başka okullar görebilir mi?**
   - Hayır. Okul yöneticisinin oluşturduğu şablonlar yalnızca kendi okuluna özeldir ve diğer okullardan tamamen izoledir.
 - **Soru: Kişiye özel (öğrenci adı yazılı) optik form PDF nereden alınır?**

@@ -11,10 +11,11 @@ async function tryInitOpenCv() {
   if (cvInitAttempted) return cvReady
   cvInitAttempted = true
   try {
-    const res = await fetch('/opencv/opencv.js', { method: 'HEAD' })
+    const cvUrl = `${import.meta.env.BASE_URL}opencv/opencv.js`
+    const res = await fetch(cvUrl, { method: 'HEAD' })
     if (res.ok) {
       // Lazy-load OpenCV.js WASM when hosted in public/opencv/
-      self.importScripts('/opencv/opencv.js')
+      self.importScripts(cvUrl)
       if (self.cv && self.cv.onRuntimeInitialized !== undefined) {
         await new Promise((resolve) => {
           self.cv.onRuntimeInitialized = () => resolve()
