@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="OptikAnaliz Sınıf ve Psikometrik Analiz Ekran Görüntüsü">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fb"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="histGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0078d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="sh3" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <style>text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif; }</style>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg3)"/>
+  <rect x="20" y="18" width="1240" height="764" rx="12" fill="#f9fafb" stroke="#d4dbe4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M32 18 H1248 A12 12 0 0 1 1260 30 V62 H20 V30 A12 12 0 0 1 32 18 Z" fill="#f3f3f3"/>
+  <line x1="20" y1="62" x2="1260" y2="62" stroke="#e2e6ec"/>
+  <rect x="40" y="28" width="24" height="24" rx="5" fill="#0067c0"/>
+  <text x="74" y="45" font-size="13" font-weight="700" fill="#1a1a1a">OptikAnaliz</text>
+  <text x="155" y="45" font-size="13" fill="#94a3b8">—</text>
+  <text x="172" y="45" font-size="13" font-weight="600" fill="#475569">2. Kurumsal TYT Deneme Sınavı · Sınıf &amp; Psikometrik Analiz</text>
+
+  <!-- Exam Subnav Tabs -->
+  <rect x="40" y="76" width="1200" height="44" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="64" y="103" font-size="12.5" fill="#64748b">Sınav Bilgisi</text>
+  <text x="172" y="103" font-size="12.5" fill="#64748b">Cevap Anahtarı</text>
+  <text x="298" y="103" font-size="12.5" fill="#64748b">Soru Analizi (p / r_pb)</text>
+  <rect x="462" y="83" width="188" height="30" rx="6" fill="#eff6fc"/>
+  <text x="478" y="103" font-size="12.5" font-weight="700" fill="#0067c0">Sınıf &amp; Psikometri (KR-20)</text>
+  <text x="676" y="103" font-size="12.5" fill="#64748b">Öğrenci Karneleri</text>
+  <text x="822" y="103" font-size="12.5" fill="#64748b">SMS &amp; Paylaşım</text>
+  <rect x="1064" y="83" width="160" height="30" rx="6" fill="#0067c0"/>
+  <text x="1084" y="103" font-size="12" font-weight="600" fill="#fff">Excel / PDF İndir</text>
+
+  <!-- 5 Psychometric KPI Cards -->
+  <g filter="url(#sh3)">
+    <rect x="40" y="138" width="226" height="98" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="60" y="164" font-size="11" font-weight="700" fill="#64748b">KR-20 GÜVENİRLİK</text>
+    <text x="60" y="202" font-size="32" font-weight="800" fill="#059669">0,91</text>
+    <rect x="140" y="182" width="106" height="22" rx="11" fill="#dcfce7"/>
+    <text x="150" y="197" font-size="10.5" font-weight="700" fill="#15803d">Yüksek Güvenirlik</text>
+    <text x="60" y="224" font-size="11" fill="#64748b">Kuder-Richardson 20</text>
+
+    <rect x="284" y="138" width="226" height="98" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="304" y="164" font-size="11" font-weight="700" fill="#64748b">STANDART HATA (SEM)</text>
+    <text x="304" y="202" font-size="32" font-weight="800" fill="#0067c0">2,84</text>
+    <text x="304" y="224" font-size="11" fill="#64748b">Ölçme hassasiyeti ±2,84 puan</text>
+
+    <rect x="528" y="138" width="226" height="98" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="548" y="164" font-size="11" font-weight="700" fill="#64748b">OKUL ORTALAMA NET</text>
+    <text x="548" y="202" font-size="32" font-weight="800" fill="#0f172a">74,82</text>
+    <text x="548" y="224" font-size="11" fill="#64748b">Medyan: 75,50 · Std. Sapma: 13,4</text>
+
+    <rect x="772" y="138" width="226" height="98" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="792" y="164" font-size="11" font-weight="700" fill="#64748b">EN YÜKSEK / EN DÜŞÜK</text>
+    <text x="792" y="202" font-size="28" font-weight="800" fill="#0f172a">104,5 <tspan font-size="18" fill="#94a3b8">/ 42,2</tspan></text>
+    <text x="792" y="224" font-size="11" fill="#64748b">120 soruluk TYT ölçeği</text>
+
+    <rect x="1016" y="138" width="224" height="98" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="1036" y="164" font-size="11" font-weight="700" fill="#64748b">ORT. GÜÇLÜK (p) / r_pb</text>
+    <text x="1036" y="202" font-size="28" font-weight="800" fill="#0284c7">0,64 <tspan font-size="18" fill="#64748b">/ 0,41</tspan></text>
+    <text x="1036" y="224" font-size="11" fill="#16a34a">Dengeli ve ayırt edici sınav</text>
+  </g>
+
+  <!-- Score Distribution Histogram -->
+  <g filter="url(#sh3)">
+    <rect x="40" y="254" width="600" height="254" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="64" y="284" font-size="15" font-weight="700" fill="#0f172a">Puan Dağılım Histogramı (10 Dilim)</text>
+    <text x="64" y="302" font-size="11.5" fill="#64748b">Normal dağılıma yakın çan eğrisi · 50 öğrencinin puan aralığı</text>
+
+    <line x1="72" y1="454" x2="612" y2="454" stroke="#cbd5e1"/>
+    <!-- 10 histogram bars -->
+    <rect x="86" y="438" width="40" height="16" rx="4" fill="url(#histGrad)" opacity="0.65"/>
+    <rect x="138" y="418" width="40" height="36" rx="4" fill="url(#histGrad)" opacity="0.72"/>
+    <rect x="190" y="394" width="40" height="60" rx="4" fill="url(#histGrad)" opacity="0.80"/>
+    <rect x="242" y="366" width="40" height="88" rx="4" fill="url(#histGrad)" opacity="0.88"/>
+    <rect x="294" y="336" width="40" height="118" rx="4" fill="url(#histGrad)"/>
+    <rect x="346" y="324" width="40" height="130" rx="4" fill="#0067c0"/>
+    <rect x="398" y="352" width="40" height="102" rx="4" fill="url(#histGrad)" opacity="0.92"/>
+    <rect x="450" y="384" width="40" height="70" rx="4" fill="url(#histGrad)" opacity="0.82"/>
+    <rect x="502" y="412" width="40" height="42" rx="4" fill="url(#histGrad)" opacity="0.74"/>
+    <rect x="554" y="434" width="40" height="20" rx="4" fill="url(#histGrad)" opacity="0.65"/>
+
+    <g font-size="10" fill="#64748b" text-anchor="middle">
+      <text x="106" y="472">0-10</text><text x="158" y="472">10-20</text><text x="210" y="472">20-30</text><text x="262" y="472">30-40</text>
+      <text x="314" y="472">40-50</text><text x="366" y="472">50-60</text><text x="418" y="472">60-70</text><text x="470" y="472">70-80</text>
+      <text x="522" y="472">80-90</text><text x="574" y="472">90-100</text>
+    </g>
+  </g>
+
+  <!-- Automated Pedagogical Commentary Card -->
+  <g filter="url(#sh3)">
+    <rect x="658" y="254" width="582" height="254" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="682" y="284" font-size="15" font-weight="700" fill="#0f172a">Otomatik Psikometrik Değerlendirme</text>
+    <rect x="682" y="302" width="534" height="58" rx="8" fill="#ecfdf5" stroke="#bbf7d0"/>
+    <text x="698" y="324" font-size="12.5" font-weight="700" fill="#166534">✓ Sınav Güvenirliği Mükemmel (KR-20 = 0,91)</text>
+    <text x="698" y="344" font-size="11.5" fill="#15803d">Sınav, yüksek ve düşük başarılı öğrencileri tutarlı şekilde ayırt etmektedir.</text>
+
+    <rect x="682" y="372" width="534" height="58" rx="8" fill="#eff6fc" stroke="#bfdbfe"/>
+    <text x="698" y="394" font-size="12.5" font-weight="700" fill="#1e40af">↗ 1. Denemeye Göre +5,14 Net Artış</text>
+    <text x="698" y="414" font-size="11.5" fill="#1d4ed8">En yüksek artış 12-A (+6,3 net) ve 11-B (+5,4 net) sınıflarında gözlemlendi.</text>
+
+    <rect x="682" y="442" width="534" height="48" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="698" y="464" font-size="12.5" font-weight="700" fill="#92400e">! Telafi Önerisi: Geometri &amp; Optik Kazanımları</text>
+    <text x="698" y="480" font-size="11.5" fill="#a16207">Soru 88, 94 ve 109'da başarı oranı %35 altında. Ek etüt planlanması önerilir.</text>
+  </g>
+
+  <!-- Class Breakdown Table -->
+  <g filter="url(#sh3)">
+    <rect x="40" y="526" width="1200" height="236" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="64" y="556" font-size="15" font-weight="700" fill="#0f172a">Şube Bazlı Detaylı Karşılaştırma</text>
+    <rect x="40" y="570" width="1200" height="32" fill="#f8fafc"/>
+    <text x="64" y="590" font-size="11" font-weight="700" fill="#64748b">ŞUBE</text>
+    <text x="200" y="590" font-size="11" font-weight="700" fill="#64748b">ÖĞRENCİ</text>
+    <text x="320" y="590" font-size="11" font-weight="700" fill="#64748b">TÜRKÇE NET</text>
+    <text x="470" y="590" font-size="11" font-weight="700" fill="#64748b">SOSYAL NET</text>
+    <text x="620" y="590" font-size="11" font-weight="700" fill="#64748b">MATEMATİK NET</text>
+    <text x="790" y="590" font-size="11" font-weight="700" fill="#64748b">FEN NET</text>
+    <text x="930" y="590" font-size="11" font-weight="700" fill="#64748b">TOPLAM NET</text>
+    <text x="1090" y="590" font-size="11" font-weight="700" fill="#64748b">ORT. PUAN</text>
+
+    <!-- 4 Class Rows -->
+    <g font-size="13" fill="#1e293b">
+      <text x="64" y="628" font-weight="700" fill="#0067c0">12-A</text><text x="200" y="628">13</text><text x="320" y="628">31,40</text><text x="470" y="628">14,90</text><text x="620" y="628">24,80</text><text x="790" y="628">10,30</text><text x="930" y="628" font-weight="800">81,40</text><text x="1090" y="628" font-weight="700" fill="#059669">74,60</text>
+      <line x1="60" y1="642" x2="1220" y2="642" stroke="#f1f5f9"/>
+
+      <text x="64" y="668" font-weight="700" fill="#0067c0">12-B</text><text x="200" y="668">13</text><text x="320" y="668">29,80</text><text x="470" y="668">13,70</text><text x="620" y="668">22,60</text><text x="790" y="668">10,10</text><text x="930" y="668" font-weight="800">76,20</text><text x="1090" y="668" font-weight="700" fill="#059669">69,85</text>
+      <line x1="60" y1="682" x2="1220" y2="682" stroke="#f1f5f9"/>
+
+      <text x="64" y="708" font-weight="700" fill="#0284c7">11-A</text><text x="200" y="708">12</text><text x="320" y="708">28,60</text><text x="470" y="708">13,20</text><text x="620" y="708">21,40</text><text x="790" y="708">9,60</text><text x="930" y="708" font-weight="800">72,80</text><text x="1090" y="708" font-weight="700" fill="#0284c7">66,40</text>
+      <line x1="60" y1="722" x2="1220" y2="722" stroke="#f1f5f9"/>
+
+      <text x="64" y="748" font-weight="700" fill="#0284c7">11-B</text><text x="200" y="748">12</text><text x="320" y="748">27,20</text><text x="470" y="748">12,50</text><text x="620" y="748">20,10</text><text x="790" y="748">9,10</text><text x="930" y="748" font-weight="800">68,90</text><text x="1090" y="748" font-weight="700" fill="#0284c7">62,75</text>
+    </g>
+  </g>
+</svg>

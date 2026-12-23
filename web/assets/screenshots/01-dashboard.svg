@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="OptikAnaliz Yönetim Paneli Ekran Görüntüsü">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fb"/>
+      <stop offset="100%" stop-color="#f5f8fc"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0078d4"/>
+      <stop offset="100%" stop-color="#005a9e"/>
+    </linearGradient>
+    <linearGradient id="barTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Desktop Canvas -->
+  <rect width="1280" height="800" fill="url(#bg1)"/>
+
+  <!-- WinUI App Frame -->
+  <rect x="20" y="18" width="1240" height="764" rx="12" fill="#f3f3f3" stroke="#d4dbe4" stroke-width="1.5"/>
+
+  <!-- Top Titlebar -->
+  <path d="M32 18 H1248 A12 12 0 0 1 1260 30 V62 H20 V30 A12 12 0 0 1 32 18 Z" fill="#f3f3f3"/>
+  <line x1="20" y1="62" x2="1260" y2="62" stroke="#e2e6ec" stroke-width="1"/>
+
+  <!-- App Logo & Title -->
+  <rect x="40" y="28" width="24" height="24" rx="5" fill="#0067c0"/>
+  <rect x="44" y="32" width="5" height="5" rx="1" fill="#ffffff"/>
+  <rect x="55" y="32" width="5" height="5" rx="1" fill="#ffffff"/>
+  <rect x="44" y="43" width="5" height="5" rx="1" fill="#ffffff"/>
+  <rect x="55" y="43" width="5" height="5" rx="1" fill="#ffffff"/>
+  <circle cx="52" cy="40" r="2.2" fill="#60cdff"/>
+  <text x="74" y="45" font-size="13" font-weight="700" fill="#1a1a1a">OptikAnaliz</text>
+  <text x="155" y="45" font-size="13" fill="#94a3b8">—</text>
+  <text x="172" y="45" font-size="13" font-weight="500" fill="#475569">Yönetim Paneli</text>
+  <rect x="278" y="30" width="142" height="20" rx="4" fill="#e5eaf0"/>
+  <text x="288" y="44" font-size="11" font-weight="600" fill="#475569">Örnek Anadolu Lisesi</text>
+
+  <!-- Right Header Controls -->
+  <rect x="1096" y="30" width="84" height="22" rx="4" fill="#e8f5e9" stroke="#bbf7d0"/>
+  <circle cx="1108" cy="41" r="3.5" fill="#16a34a"/>
+  <text x="1117" y="45" font-size="11" font-weight="600" fill="#166534">Çevrimiçi</text>
+  <circle cx="1202" cy="41" r="12" fill="#e5eaf0"/>
+  <text x="1197" y="45" font-size="11" font-weight="700" fill="#334155">3</text>
+  <circle cx="1234" cy="41" r="12" fill="#0067c0"/>
+  <text x="1225" y="45" font-size="10" font-weight="700" fill="#ffffff">AY</text>
+
+  <!-- Left Sidebar -->
+  <rect x="20" y="62" width="224" height="690" fill="#f3f3f3"/>
+  <!-- User Profile -->
+  <circle cx="50" cy="96" r="16" fill="#0067c0"/>
+  <text x="41" y="100" font-size="11" font-weight="700" fill="#ffffff">AY</text>
+  <text x="76" y="93" font-size="13" font-weight="700" fill="#1a1a1a">Aylin Yılmaz</text>
+  <text x="76" y="108" font-size="11" fill="#64748b">Okul Müdürü</text>
+
+  <!-- Primary CTA Button -->
+  <rect x="34" y="126" width="196" height="34" rx="5" fill="#0067c0"/>
+  <text x="90" y="147" font-size="12.5" font-weight="600" fill="#ffffff">+ Yeni Sınav</text>
+
+  <!-- Sidebar Menu Items -->
+  <text x="42" y="185" font-size="11" font-weight="600" fill="#64748b">GENEL BAKIŞ</text>
+  <rect x="32" y="194" width="200" height="34" rx="6" fill="#e5ecf5"/>
+  <rect x="32" y="202" width="3.5" height="18" rx="2" fill="#0067c0"/>
+  <text x="52" y="216" font-size="13" font-weight="700" fill="#0067c0">Yönetim Paneli</text>
+
+  <text x="52" y="252" font-size="13" fill="#334155">Sınavlar (2)</text>
+  <text x="52" y="286" font-size="13" fill="#334155">Optik Şablonlar</text>
+
+  <text x="42" y="324" font-size="11" font-weight="600" fill="#64748b">AKADEMİK KAYIT</text>
+  <text x="52" y="352" font-size="13" fill="#334155">Öğrenciler (50)</text>
+  <text x="52" y="386" font-size="13" fill="#334155">Sınıflar &amp; Öğretmenler</text>
+  <text x="52" y="420" font-size="13" fill="#334155">MEB / ÖSYM Kazanımlar</text>
+
+  <text x="42" y="458" font-size="11" font-weight="600" fill="#64748b">İLETİŞİM &amp; ANALİZ</text>
+  <text x="52" y="486" font-size="13" fill="#334155">SMS &amp; Paylaşım Merkezi</text>
+  <text x="52" y="520" font-size="13" fill="#334155">PDF &amp; Excel Raporlar</text>
+
+  <!-- Main Workspace Area -->
+  <path d="M254 62 H1260 V752 H244 V72 A10 10 0 0 1 254 62 Z" fill="#f9fafb" stroke="#e2e6ec" stroke-width="1"/>
+
+  <!-- Page Header -->
+  <text x="276" y="102" font-size="22" font-weight="700" fill="#0f172a">Hoş geldiniz, Aylin Yılmaz</text>
+  <text x="276" y="122" font-size="13" fill="#64748b">2026-2027 Eğitim Öğretim Yılı · Kurumsal Sınav ve Psikometri Özeti</text>
+  <rect x="1084" y="84" width="146" height="34" rx="6" fill="#0067c0"/>
+  <text x="1102" y="105" font-size="12" font-weight="600" fill="#ffffff">Optik Form Oku →</text>
+
+  <!-- 4 KPI Cards -->
+  <g filter="url(#cardShadow)">
+    <rect x="276" y="144" width="224" height="104" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="296" y="172" font-size="12" font-weight="600" fill="#64748b">TOPLAM ÖĞRENCİ</text>
+    <text x="296" y="212" font-size="34" font-weight="800" fill="#0f172a">50</text>
+    <rect x="352" y="190" width="92" height="22" rx="11" fill="#eff6fc"/>
+    <text x="364" y="205" font-size="11" font-weight="600" fill="#0067c0">4 Aktif Şube</text>
+    <text x="296" y="234" font-size="11" fill="#16a34a">50 bağlı veli hesabı aktif</text>
+
+    <rect x="516" y="144" width="224" height="104" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="536" y="172" font-size="12" font-weight="600" fill="#64748b">ÖĞRETMEN KADROSU</text>
+    <text x="536" y="212" font-size="34" font-weight="800" fill="#0f172a">10</text>
+    <rect x="592" y="190" width="112" height="22" rx="11" fill="#f0fdfa"/>
+    <text x="603" y="205" font-size="11" font-weight="600" fill="#0d9488">24 Sınıf Ataması</text>
+    <text x="536" y="234" font-size="11" fill="#64748b">Tüm branşlar eşleştirildi</text>
+
+    <rect x="756" y="144" width="224" height="104" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="776" y="172" font-size="12" font-weight="600" fill="#64748b">YAYINLANAN SINAV</text>
+    <text x="776" y="212" font-size="34" font-weight="800" fill="#0f172a">2</text>
+    <rect x="812" y="190" width="128" height="22" rx="11" fill="#ecfdf5"/>
+    <text x="822" y="205" font-size="11" font-weight="600" fill="#059669">100 Optik Okuma</text>
+    <text x="776" y="234" font-size="11" fill="#64748b">TYT 120 Soru · A &amp; B Kitapçık</text>
+
+    <rect x="996" y="144" width="234" height="104" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="1016" y="172" font-size="12" font-weight="600" fill="#64748b">SON SINAV ORT. NET</text>
+    <text x="1016" y="212" font-size="34" font-weight="800" fill="#0067c0">74,82</text>
+    <rect x="1124" y="190" width="84" height="22" rx="11" fill="#dcfce7"/>
+    <text x="1136" y="205" font-size="11" font-weight="700" fill="#15803d">+5,14 Net ↑</text>
+    <text x="1016" y="234" font-size="11" fill="#64748b">KR-20 Güvenirlik: 0,91 (Yüksek)</text>
+  </g>
+
+  <!-- Chart Card Left: Class Average Comparison -->
+  <g filter="url(#cardShadow)">
+    <rect x="276" y="268" width="560" height="260" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="298" y="298" font-size="15" font-weight="700" fill="#0f172a">Sınıflara Göre Deneme Gelişimi (Ortalama Net)</text>
+    <text x="298" y="316" font-size="11.5" fill="#64748b">1. Kurumsal TYT vs. 2. Kurumsal TYT Deneme Sınavı</text>
+
+    <!-- Legend -->
+    <rect x="652" y="287" width="10" height="10" rx="2" fill="#93c5fd"/>
+    <text x="668" y="296" font-size="11" fill="#475569">1. TYT</text>
+    <rect x="720" y="287" width="10" height="10" rx="2" fill="#0067c0"/>
+    <text x="736" y="296" font-size="11" fill="#475569">2. TYT</text>
+
+    <!-- Horizontal Grid Lines -->
+    <line x1="320" y1="350" x2="808" y2="350" stroke="#f1f5f9" stroke-width="1"/>
+    <line x1="320" y1="390" x2="808" y2="390" stroke="#f1f5f9" stroke-width="1"/>
+    <line x1="320" y1="430" x2="808" y2="430" stroke="#f1f5f9" stroke-width="1"/>
+    <line x1="320" y1="470" x2="808" y2="470" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="296" y="354" font-size="10" fill="#94a3b8">90</text>
+    <text x="296" y="394" font-size="10" fill="#94a3b8">70</text>
+    <text x="296" y="434" font-size="10" fill="#94a3b8">50</text>
+    <text x="296" y="474" font-size="10" fill="#94a3b8">30</text>
+
+    <!-- Bars: 12-A -->
+    <rect x="358" y="378" width="32" height="92" rx="4" fill="#93c5fd"/>
+    <rect x="396" y="356" width="32" height="114" rx="4" fill="url(#barBlue)"/>
+    <text x="399" y="349" font-size="10.5" font-weight="700" fill="#0067c0">81,4</text>
+    <text x="378" y="492" font-size="12" font-weight="600" fill="#334155">12-A</text>
+
+    <!-- Bars: 12-B -->
+    <rect x="478" y="392" width="32" height="78" rx="4" fill="#93c5fd"/>
+    <rect x="516" y="372" width="32" height="98" rx="4" fill="url(#barBlue)"/>
+    <text x="519" y="365" font-size="10.5" font-weight="700" fill="#0067c0">76,2</text>
+    <text x="498" y="492" font-size="12" font-weight="600" fill="#334155">12-B</text>
+
+    <!-- Bars: 11-A -->
+    <rect x="598" y="402" width="32" height="68" rx="4" fill="#93c5fd"/>
+    <rect x="636" y="384" width="32" height="86" rx="4" fill="url(#barTeal)"/>
+    <text x="639" y="377" font-size="10.5" font-weight="700" fill="#0284c7">72,8</text>
+    <text x="618" y="492" font-size="12" font-weight="600" fill="#334155">11-A</text>
+
+    <!-- Bars: 11-B -->
+    <rect x="718" y="414" width="32" height="56" rx="4" fill="#93c5fd"/>
+    <rect x="756" y="394" width="32" height="76" rx="4" fill="url(#barTeal)"/>
+    <text x="759" y="387" font-size="10.5" font-weight="700" fill="#0284c7">68,9</text>
+    <text x="738" y="492" font-size="12" font-weight="600" fill="#334155">11-B</text>
+  </g>
+
+  <!-- Right Card: Subject Performance Summary -->
+  <g filter="url(#cardShadow)">
+    <rect x="854" y="268" width="376" height="260" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="876" y="298" font-size="15" font-weight="700" fill="#0f172a">Ders Bazlı Başarı Oranları</text>
+    <text x="876" y="316" font-size="11.5" fill="#64748b">2. Kurumsal TYT Denemesi · 50 Öğrenci</text>
+
+    <text x="876" y="354" font-size="12.5" font-weight="600" fill="#1e293b">Türkçe (40 Soru)</text>
+    <text x="1162" y="354" font-size="12.5" font-weight="700" fill="#0067c0">%74,5</text>
+    <rect x="876" y="362" width="330" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="876" y="362" width="246" height="10" rx="5" fill="#0067c0"/>
+
+    <text x="876" y="398" font-size="12.5" font-weight="600" fill="#1e293b">Sosyal Bilimler (20 Soru)</text>
+    <text x="1162" y="398" font-size="12.5" font-weight="700" fill="#0284c7">%69,0</text>
+    <rect x="876" y="406" width="330" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="876" y="406" width="228" height="10" rx="5" fill="#0ea5e9"/>
+
+    <text x="876" y="442" font-size="12.5" font-weight="600" fill="#1e293b">Temel Matematik (40 Soru)</text>
+    <text x="1162" y="442" font-size="12.5" font-weight="700" fill="#059669">%61,2</text>
+    <rect x="876" y="450" width="330" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="876" y="450" width="202" height="10" rx="5" fill="#10b981"/>
+
+    <text x="876" y="486" font-size="12.5" font-weight="600" fill="#1e293b">Fen Bilimleri (20 Soru)</text>
+    <text x="1162" y="486" font-size="12.5" font-weight="700" fill="#d97706">%56,8</text>
+    <rect x="876" y="494" width="330" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="876" y="494" width="187" height="10" rx="5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Bottom Recent Exams Table -->
+  <g filter="url(#cardShadow)">
+    <rect x="276" y="546" width="954" height="184" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="298" y="576" font-size="15" font-weight="700" fill="#0f172a">Son Deneme Sınavları</text>
+    <rect x="276" y="592" width="954" height="32" fill="#f8fafc"/>
+    <text x="298" y="612" font-size="11" font-weight="700" fill="#64748b">SINAV ADI</text>
+    <text x="610" y="612" font-size="11" font-weight="700" fill="#64748b">TÜR</text>
+    <text x="700" y="612" font-size="11" font-weight="700" fill="#64748b">KATILIM</text>
+    <text x="815" y="612" font-size="11" font-weight="700" fill="#64748b">ORT. NET</text>
+    <text x="930" y="612" font-size="11" font-weight="700" fill="#64748b">KR-20</text>
+    <text x="1030" y="612" font-size="11" font-weight="700" fill="#64748b">DURUM</text>
+
+    <!-- Row 1 -->
+    <text x="298" y="652" font-size="13" font-weight="600" fill="#0f172a">2. Kurumsal TYT Deneme Sınavı</text>
+    <rect x="606" y="638" width="46" height="20" rx="4" fill="#eff6fc"/>
+    <text x="616" y="652" font-size="11" font-weight="700" fill="#0067c0">TYT</text>
+    <text x="700" y="652" font-size="13" fill="#334155">50 / 50</text>
+    <text x="815" y="652" font-size="13" font-weight="700" fill="#0f172a">74,82</text>
+    <text x="930" y="652" font-size="13" font-weight="600" fill="#059669">0,91</text>
+    <rect x="1028" y="638" width="82" height="20" rx="10" fill="#dcfce7"/>
+    <text x="1041" y="652" font-size="11" font-weight="700" fill="#15803d">Yayınlandı</text>
+    <text x="1142" y="652" font-size="12" font-weight="600" fill="#0067c0">Analizler →</text>
+    <line x1="296" y1="672" x2="1210" y2="672" stroke="#f1f5f9"/>
+
+    <!-- Row 2 -->
+    <text x="298" y="704" font-size="13" font-weight="600" fill="#0f172a">1. Kurumsal TYT Deneme Sınavı</text>
+    <rect x="606" y="690" width="46" height="20" rx="4" fill="#eff6fc"/>
+    <text x="616" y="704" font-size="11" font-weight="700" fill="#0067c0">TYT</text>
+    <text x="700" y="704" font-size="13" fill="#334155">50 / 50</text>
+    <text x="815" y="704" font-size="13" font-weight="700" fill="#0f172a">69,68</text>
+    <text x="930" y="704" font-size="13" font-weight="600" fill="#059669">0,89</text>
+    <rect x="1028" y="690" width="82" height="20" rx="10" fill="#dcfce7"/>
+    <text x="1041" y="704" font-size="11" font-weight="700" fill="#15803d">Yayınlandı</text>
+    <text x="1142" y="704" font-size="12" font-weight="600" fill="#0067c0">Analizler →</text>
+  </g>
+
+  <!-- Bottom Status Bar -->
+  <line x1="20" y1="752" x2="1260" y2="752" stroke="#e2e6ec"/>
+  <circle cx="40" cy="767" r="3.5" fill="#16a34a"/>
+  <text x="52" y="771" font-size="11" fill="#64748b">Sunucu Bağlı  |  Örnek Anadolu Lisesi  |  Okul Müdürü</text>
+  <text x="1088" y="771" font-size="11" fill="#64748b">OptikAnaliz PWA v2.4</text>
+</svg>

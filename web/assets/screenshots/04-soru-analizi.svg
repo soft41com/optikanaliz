@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="OptikAnaliz Soru ve Madde Analizi Ekran Görüntüsü">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fb"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="sh4" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg4)"/>
+  <rect x="20" y="18" width="1240" height="764" rx="12" fill="#f9fafb" stroke="#d4dbe4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M32 18 H1248 A12 12 0 0 1 1260 30 V62 H20 V30 A12 12 0 0 1 32 18 Z" fill="#f3f3f3"/>
+  <line x1="20" y1="62" x2="1260" y2="62" stroke="#e2e6ec"/>
+  <rect x="40" y="28" width="24" height="24" rx="5" fill="#0067c0"/>
+  <text x="74" y="45" font-size="13" font-weight="700" fill="#1a1a1a">OptikAnaliz</text>
+  <text x="155" y="45" font-size="13" fill="#94a3b8">—</text>
+  <text x="172" y="45" font-size="13" font-weight="600" fill="#475569">Soru &amp; Madde Analizi (p, D, r_pb ve Çeldirici Dağılımı)</text>
+
+  <!-- Subject Filter Bar -->
+  <rect x="40" y="76" width="1200" height="48" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="54" y="85" width="96" height="30" rx="6" fill="#0067c0"/><text x="72" y="104" font-size="12" font-weight="700" fill="#fff">Tümü (120)</text>
+  <rect x="158" y="85" width="98" height="30" rx="6" fill="#f1f5f9"/><text x="176" y="104" font-size="12" font-weight="600" fill="#334155">Türkçe (40)</text>
+  <rect x="264" y="85" width="98" height="30" rx="6" fill="#f1f5f9"/><text x="282" y="104" font-size="12" font-weight="600" fill="#334155">Sosyal (20)</text>
+  <rect x="370" y="85" width="116" height="30" rx="6" fill="#eff6fc" stroke="#93c5fd"/><text x="386" y="104" font-size="12" font-weight="700" fill="#0067c0">Matematik (40)</text>
+  <rect x="494" y="85" width="84" height="30" rx="6" fill="#f1f5f9"/><text x="512" y="104" font-size="12" font-weight="600" fill="#334155">Fen (20)</text>
+
+  <!-- Alert Pill -->
+  <rect x="920" y="85" width="306" height="30" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="936" y="104" font-size="11.5" font-weight="700" fill="#b91c1c">⚠ 2 Soruda Yüksek Çeldirici / Anahtar Kontrolü</text>
+
+  <!-- Top Scatter / Summary Row -->
+  <g filter="url(#sh4)">
+    <rect x="40" y="140" width="760" height="220" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="64" y="170" font-size="15" font-weight="700" fill="#0f172a">Madde Güçlüğü (p) × Ayırt Edicilik (r_pb) Haritası</text>
+    <text x="64" y="188" font-size="11.5" fill="#64748b">Yeşil: İdeal (r_pb ≥ 0,30) · Sarı: Orta (0,15–0,29) · Kırmızı: Gözden Geçirilmeli (&lt; 0,15)</text>
+
+    <!-- Coordinate Box -->
+    <rect x="90" y="206" width="680" height="126" fill="#f8fafc" stroke="#e2e8f0"/>
+    <line x1="90" y1="268" x2="770" y2="268" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+    <line x1="430" y1="206" x2="430" y2="332" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+    <!-- Ideal green zone -->
+    <rect x="240" y="210" width="380" height="58" fill="#dcfce7" opacity="0.35"/>
+
+    <!-- Scatter Points -->
+    <circle cx="290" cy="232" r="6" fill="#16a34a"/><circle cx="340" cy="224" r="6" fill="#16a34a"/>
+    <circle cx="385" cy="240" r="6" fill="#16a34a"/><circle cx="420" cy="228" r="6" fill="#16a34a"/>
+    <circle cx="465" cy="236" r="6" fill="#16a34a"/><circle cx="510" cy="222" r="6" fill="#16a34a"/>
+    <circle cx="545" cy="244" r="6" fill="#16a34a"/><circle cx="590" cy="235" r="6" fill="#16a34a"/>
+    <circle cx="625" cy="248" r="6" fill="#16a34a"/><circle cx="315" cy="252" r="6" fill="#16a34a"/>
+    <circle cx="495" cy="254" r="6" fill="#16a34a"/><circle cx="215" cy="274" r="6" fill="#f59e0b"/>
+    <circle cx="670" cy="280" r="6" fill="#f59e0b"/><circle cx="170" cy="292" r="6" fill="#f59e0b"/>
+    <circle cx="195" cy="316" r="7" fill="#dc2626" stroke="#fee2e2" stroke-width="3"/>
+    <circle cx="560" cy="314" r="7" fill="#dc2626" stroke="#fee2e2" stroke-width="3"/>
+
+    <text x="90" y="348" font-size="10.5" fill="#64748b">Çok Zor (p=0,0)</text>
+    <text x="395" y="348" font-size="10.5" fill="#64748b">Orta Güçlük (p=0,5)</text>
+    <text x="692" y="348" font-size="10.5" fill="#64748b">Çok Kolay (p=1,0)</text>
+
+    <!-- Right Distractor Card -->
+    <rect x="818" y="140" width="422" height="220" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="840" y="170" font-size="15" font-weight="700" fill="#0f172a">Seçili Soru: Matematik S.24</text>
+    <text x="840" y="188" font-size="11.5" fill="#64748b">Kazanım: TYT.MAT.3.2 — İkinci Dereceden Denklemler</text>
+    <text x="840" y="216" font-size="12" font-weight="700" fill="#334155">Şık İşaretleme Dağılımı (Doğru Cevap: C)</text>
+
+    <g font-size="11.5" font-weight="600">
+      <text x="840" y="242" fill="#475569">A</text><rect x="862" y="230" width="290" height="14" rx="4" fill="#f1f5f9"/><rect x="862" y="230" width="38" height="14" rx="4" fill="#94a3b8"/><text x="1162" y="242" fill="#64748b">%12</text>
+      <text x="840" y="266" fill="#475569">B</text><rect x="862" y="254" width="290" height="14" rx="4" fill="#f1f5f9"/><rect x="862" y="254" width="64" height="14" rx="4" fill="#f59e0b"/><text x="1162" y="266" fill="#b45309">%22</text>
+      <text x="840" y="290" fill="#15803d">C ✓</text><rect x="862" y="278" width="290" height="14" rx="4" fill="#f1f5f9"/><rect x="862" y="278" width="148" height="14" rx="4" fill="#16a34a"/><text x="1162" y="290" fill="#15803d">%52</text>
+      <text x="840" y="314" fill="#475569">D</text><rect x="862" y="302" width="290" height="14" rx="4" fill="#f1f5f9"/><rect x="862" y="302" width="24" height="14" rx="4" fill="#94a3b8"/><text x="1162" y="314" fill="#64748b">%8</text>
+      <text x="840" y="338" fill="#475569">Boş</text><rect x="862" y="326" width="290" height="14" rx="4" fill="#f1f5f9"/><rect x="862" y="326" width="18" height="14" rx="4" fill="#cbd5e1"/><text x="1162" y="338" fill="#64748b">%6</text>
+    </g>
+  </g>
+
+  <!-- Detailed Item Analysis Table -->
+  <g filter="url(#sh4)">
+    <rect x="40" y="378" width="1200" height="384" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="64" y="408" font-size="15" font-weight="700" fill="#0f172a">Soru Bazlı Psikometri &amp; Kazanım Tablosu</text>
+    <rect x="40" y="422" width="1200" height="32" fill="#f8fafc"/>
+    <text x="64" y="442" font-size="11" font-weight="700" fill="#64748b">SORU</text>
+    <text x="148" y="442" font-size="11" font-weight="700" fill="#64748b">DERS</text>
+    <text x="270" y="442" font-size="11" font-weight="700" fill="#64748b">KAZANIM</text>
+    <text x="620" y="442" font-size="11" font-weight="700" fill="#64748b">CEVAP</text>
+    <text x="706" y="442" font-size="11" font-weight="700" fill="#64748b">GÜÇLÜK (p)</text>
+    <text x="822" y="442" font-size="11" font-weight="700" fill="#64748b">AYIRT ED. (D)</text>
+    <text x="944" y="442" font-size="11" font-weight="700" fill="#64748b">r_pb</text>
+    <text x="1038" y="442" font-size="11" font-weight="700" fill="#64748b">DEĞERLENDİRME</text>
+
+    <!-- 6 Table Rows -->
+    <g font-size="12.5" fill="#1e293b">
+      <text x="64" y="482" class="mono" font-weight="700">MAT-1</text><text x="148" y="482">Matematik</text><text x="270" y="482">Temel Kavramlar ve Sayı Basamakları</text><text x="634" y="482" font-weight="800" fill="#0067c0">B</text><text x="716" y="482">0,84</text><text x="836" y="482">0,38</text><text x="944" y="482" font-weight="700" fill="#16a34a">0,42</text>
+      <rect x="1038" y="467" width="136" height="22" rx="11" fill="#dcfce7"/><text x="1054" y="482" font-size="11" font-weight="700" fill="#15803d">Kolay · Ayırt Edici</text>
+      <line x1="60" y1="498" x2="1220" y2="498" stroke="#f1f5f9"/>
+
+      <text x="64" y="530" class="mono" font-weight="700">MAT-14</text><text x="148" y="530">Matematik</text><text x="270" y="530">Oran-Orantı ve Hareket Problemleri</text><text x="634" y="530" font-weight="800" fill="#0067c0">D</text><text x="716" y="530">0,62</text><text x="836" y="530">0,54</text><text x="944" y="530" font-weight="700" fill="#16a34a">0,58</text>
+      <rect x="1038" y="515" width="136" height="22" rx="11" fill="#dcfce7"/><text x="1054" y="530" font-size="11" font-weight="700" fill="#15803d">İdeal · Çok Seçici</text>
+      <line x1="60" y1="546" x2="1220" y2="546" stroke="#f1f5f9"/>
+
+      <rect x="42" y="548" width="1196" height="46" fill="#eff6fc"/>
+      <text x="64" y="578" class="mono" font-weight="700" fill="#0067c0">MAT-24</text><text x="148" y="578" font-weight="600">Matematik</text><text x="270" y="578" font-weight="600">İkinci Dereceden Denklemler ve Kökler</text><text x="634" y="578" font-weight="800" fill="#0067c0">C</text><text x="716" y="578" font-weight="700">0,52</text><text x="836" y="578" font-weight="700">0,48</text><text x="944" y="578" font-weight="700" fill="#16a34a">0,51</text>
+      <rect x="1038" y="563" width="136" height="22" rx="11" fill="#dbeafe"/><text x="1056" y="578" font-size="11" font-weight="700" fill="#1d4ed8">Orta · Çok İyi</text>
+      <line x1="60" y1="594" x2="1220" y2="594" stroke="#e2e8f0"/>
+
+      <text x="64" y="626" class="mono" font-weight="700">MAT-31</text><text x="148" y="626">Matematik</text><text x="270" y="626">Üçgende Benzerlik ve Alan İlişkileri</text><text x="634" y="626" font-weight="800" fill="#0067c0">E</text><text x="716" y="626">0,34</text><text x="836" y="626">0,44</text><text x="944" y="626" font-weight="700" fill="#16a34a">0,46</text>
+      <rect x="1038" y="611" width="136" height="22" rx="11" fill="#fef3c7"/><text x="1054" y="626" font-size="11" font-weight="700" fill="#b45309">Zor · Ayırt Edici</text>
+      <line x1="60" y1="642" x2="1220" y2="642" stroke="#f1f5f9"/>
+
+      <text x="64" y="674" class="mono" font-weight="700">MAT-36</text><text x="148" y="674">Matematik</text><text x="270" y="674">Katı Cisimler ve Hacim Hesaplamaları</text><text x="634" y="674" font-weight="800" fill="#0067c0">A</text><text x="716" y="674">0,28</text><text x="836" y="674">0,22</text><text x="944" y="674" font-weight="700" fill="#d97706">0,24</text>
+      <rect x="1038" y="659" width="136" height="22" rx="11" fill="#fef3c7"/><text x="1052" y="674" font-size="11" font-weight="700" fill="#b45309">Zor · Telafi Gerekli</text>
+      <line x1="60" y1="690" x2="1220" y2="690" stroke="#f1f5f9"/>
+
+      <text x="64" y="722" class="mono" font-weight="700">FEN-09</text><text x="148" y="722">Fen Bilimleri</text><text x="270" y="722">Optik: Küresel Aynalar ve Görüntü Oluşumu</text><text x="634" y="722" font-weight="800" fill="#dc2626">B</text><text x="716" y="722">0,19</text><text x="836" y="722">-0,04</text><text x="944" y="722" font-weight="700" fill="#dc2626">-0,06</text>
+      <rect x="1038" y="707" width="152" height="22" rx="11" fill="#fee2e2"/><text x="1052" y="722" font-size="11" font-weight="700" fill="#b91c1c">⚠ Anahtar Kontrolü</text>
+    </g>
+  </g>
+</svg>

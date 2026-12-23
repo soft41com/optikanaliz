@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="OptikAnaliz Tarayıcı İçi Optik Okuma Motoru Ekran Görüntüsü">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fb"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="sh2" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <style>
+      text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg2)"/>
+  <rect x="20" y="18" width="1240" height="764" rx="12" fill="#f3f3f3" stroke="#d4dbe4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <line x1="20" y1="62" x2="1260" y2="62" stroke="#e2e6ec"/>
+  <rect x="40" y="28" width="24" height="24" rx="5" fill="#0067c0"/>
+  <rect x="44" y="32" width="5" height="5" rx="1" fill="#fff"/>
+  <rect x="55" y="32" width="5" height="5" rx="1" fill="#fff"/>
+  <rect x="44" y="43" width="5" height="5" rx="1" fill="#fff"/>
+  <rect x="55" y="43" width="5" height="5" rx="1" fill="#fff"/>
+  <text x="74" y="45" font-size="13" font-weight="700" fill="#1a1a1a">OptikAnaliz</text>
+  <text x="155" y="45" font-size="13" fill="#94a3b8">—</text>
+  <text x="172" y="45" font-size="13" font-weight="500" fill="#475569">Optik Form Okuma (OMR Sihirbazı)</text>
+
+  <!-- Step Progress Bar -->
+  <rect x="40" y="76" width="1200" height="50" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="80" cy="101" r="12" fill="#16a34a"/>
+  <text x="76" y="105" font-size="11" font-weight="700" fill="#fff">✓</text>
+  <text x="100" y="105" font-size="12" font-weight="600" fill="#334155">1. Sınav &amp; Anahtar</text>
+  <line x1="230" y1="101" x2="290" y2="101" stroke="#cbd5e1" stroke-width="2"/>
+
+  <circle cx="310" cy="101" r="12" fill="#0067c0"/>
+  <text x="306" y="105" font-size="11" font-weight="700" fill="#fff">2</text>
+  <text x="330" y="105" font-size="12" font-weight="700" fill="#0067c0">2. Toplu PDF / Kamera OMR Tarama</text>
+  <line x1="552" y1="101" x2="612" y2="101" stroke="#cbd5e1" stroke-width="2"/>
+
+  <circle cx="632" cy="101" r="12" fill="#e2e8f0"/>
+  <text x="628" y="105" font-size="11" font-weight="700" fill="#64748b">3</text>
+  <text x="652" y="105" font-size="12" fill="#64748b">3. Şüpheli Kontrolü</text>
+  <line x1="785" y1="101" x2="845" y2="101" stroke="#cbd5e1" stroke-width="2"/>
+
+  <circle cx="865" cy="101" r="12" fill="#e2e8f0"/>
+  <text x="861" y="105" font-size="11" font-weight="700" fill="#64748b">4</text>
+  <text x="885" y="105" font-size="12" fill="#64748b">4. Psikometrik Analiz &amp; SMS</text>
+
+  <!-- Left Panel: Live Optical Sheet Preview with Corner Anchors & Detected Bubbles -->
+  <g filter="url(#sh2)">
+    <rect x="40" y="144" width="650" height="608" rx="10" fill="#0f172a"/>
+    <text x="64" y="174" font-size="13" font-weight="600" fill="#e2e8f0">Sayfa 1 / 50 · Homografi Hizalama Başarılı (0,0° düzeltme)</text>
+    <rect x="524" y="156" width="144" height="24" rx="12" fill="#16a34a" fill-opacity="0.22" stroke="#22c55e"/>
+    <text x="538" y="172" font-size="11" font-weight="700" fill="#4ade80">● OpenCV WASM Aktif</text>
+
+    <!-- Optical Paper Sheet -->
+    <rect x="128" y="196" width="474" height="534" rx="4" fill="#ffffff"/>
+    <!-- 4 Corner Anchor Markers + Green Detection Boxes -->
+    <rect x="142" y="210" width="16" height="16" fill="#0f172a"/>
+    <rect x="138" y="206" width="24" height="24" fill="none" stroke="#22c55e" stroke-width="2"/>
+    <rect x="572" y="210" width="16" height="16" fill="#0f172a"/>
+    <rect x="568" y="206" width="24" height="24" fill="none" stroke="#22c55e" stroke-width="2"/>
+    <rect x="142" y="700" width="16" height="16" fill="#0f172a"/>
+    <rect x="138" y="696" width="24" height="24" fill="none" stroke="#22c55e" stroke-width="2"/>
+    <rect x="572" y="700" width="16" height="16" fill="#0f172a"/>
+    <rect x="568" y="696" width="24" height="24" fill="none" stroke="#22c55e" stroke-width="2"/>
+
+    <!-- Homography alignment frame -->
+    <rect x="150" y="218" width="430" height="490" fill="none" stroke="#0ea5e9" stroke-width="1.2" stroke-dasharray="6 4"/>
+
+    <!-- Sheet Header -->
+    <text x="176" y="236" font-size="11" font-weight="800" fill="#0f172a">OPTİKANALİZ · TYT STANDART OPTİK CEVAP FORMU</text>
+    <rect x="176" y="248" width="190" height="90" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="186" y="264" font-size="9.5" font-weight="700" fill="#475569">ÖĞRENCİ NUMARASI: 20260001</text>
+    <!-- Coded digits -->
+    <g transform="translate(188,274)">
+      <circle cx="8" cy="14" r="5" fill="#0067c0"/><circle cx="28" cy="4" r="5" fill="#0067c0"/>
+      <circle cx="48" cy="14" r="5" fill="#0067c0"/><circle cx="68" cy="36" r="5" fill="#0067c0"/>
+      <circle cx="88" cy="4" r="5" fill="#0067c0"/><circle cx="108" cy="4" r="5" fill="#0067c0"/>
+      <circle cx="128" cy="4" r="5" fill="#0067c0"/><circle cx="148" cy="10" r="5" fill="#0067c0"/>
+      <rect x="-2" y="-4" width="160" height="54" fill="none" stroke="#22c55e" stroke-width="1.5" rx="3"/>
+    </g>
+
+    <rect x="380" y="248" width="180" height="90" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="392" y="264" font-size="9.5" font-weight="700" fill="#475569">KİTAPÇIK TÜRÜ</text>
+    <circle cx="408" cy="296" r="10" fill="#0067c0" stroke="#22c55e" stroke-width="2.5"/>
+    <text x="404" y="300" font-size="11" font-weight="700" fill="#fff">A</text>
+    <circle cx="442" cy="296" r="10" fill="none" stroke="#94a3b8"/>
+    <text x="438" y="300" font-size="11" fill="#64748b">B</text>
+    <circle cx="476" cy="296" r="10" fill="none" stroke="#94a3b8"/>
+    <text x="472" y="300" font-size="11" fill="#64748b">C</text>
+    <circle cx="510" cy="296" r="10" fill="none" stroke="#94a3b8"/>
+    <text x="506" y="300" font-size="11" fill="#64748b">D</text>
+
+    <!-- 4 Answer Columns (TRK, SOS, MAT, FEN) -->
+    <g font-size="8.5" font-weight="700" fill="#334155">
+      <rect x="176" y="352" width="90" height="330" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="198" y="366">TÜRKÇE</text>
+      <rect x="274" y="352" width="90" height="330" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="296" y="366">SOSYAL</text>
+      <rect x="372" y="352" width="90" height="330" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="388" y="366">MATEMATİK</text>
+      <rect x="470" y="352" width="90" height="330" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="498" y="366">FEN</text>
+    </g>
+
+    <!-- Sample Detected Bubbles Grid (Green = Confirmed, Amber = Multi/Review) -->
+    <g transform="translate(188,382)">
+      <!-- Column 1 bubbles -->
+      <circle cx="8" cy="0" r="4.2" fill="#16a34a"/><circle cx="22" cy="0" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="0" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="0" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="0" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="18" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="18" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="18" r="4.2" fill="#16a34a"/><circle cx="50" cy="18" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="18" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="36" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="36" r="4.2" fill="#16a34a"/><circle cx="36" cy="36" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="36" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="36" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="54" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="54" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="54" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="54" r="4.2" fill="#16a34a"/><circle cx="64" cy="54" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="72" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="72" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="72" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="72" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="72" r="4.2" fill="#16a34a"/>
+      <circle cx="8" cy="90" r="4.2" fill="#16a34a"/><circle cx="22" cy="90" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="90" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="90" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="90" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="108" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="108" r="4.2" fill="#16a34a"/><circle cx="36" cy="108" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="108" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="108" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="126" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="126" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="126" r="4.2" fill="#16a34a"/><circle cx="50" cy="126" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="126" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="144" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="144" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="144" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="144" r="4.2" fill="#16a34a"/><circle cx="64" cy="144" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="162" r="4.2" fill="#16a34a"/><circle cx="22" cy="162" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="162" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="162" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="162" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="180" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="180" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="180" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="180" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="180" r="4.2" fill="#16a34a"/>
+      <circle cx="8" cy="198" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="198" r="4.2" fill="#16a34a"/><circle cx="36" cy="198" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="198" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="198" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="216" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="216" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="216" r="4.2" fill="#16a34a"/><circle cx="50" cy="216" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="216" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="234" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="234" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="234" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="234" r="4.2" fill="#16a34a"/><circle cx="64" cy="234" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="252" r="4.2" fill="#16a34a"/><circle cx="22" cy="252" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="252" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="50" cy="252" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="252" r="4.2" fill="none" stroke="#94a3b8"/>
+      <circle cx="8" cy="270" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="22" cy="270" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="36" cy="270" r="4.2" fill="#16a34a"/><circle cx="50" cy="270" r="4.2" fill="none" stroke="#94a3b8"/><circle cx="64" cy="270" r="4.2" fill="none" stroke="#94a3b8"/>
+
+      <!-- Column 2 bubbles -->
+      <g transform="translate(98,0)">
+        <circle cx="22" cy="0" r="4.2" fill="#16a34a"/><circle cx="50" cy="18" r="4.2" fill="#16a34a"/><circle cx="8" cy="36" r="4.2" fill="#16a34a"/><circle cx="36" cy="54" r="4.2" fill="#16a34a"/><circle cx="64" cy="72" r="4.2" fill="#16a34a"/>
+        <circle cx="22" cy="90" r="4.2" fill="#16a34a"/><circle cx="36" cy="108" r="4.2" fill="#16a34a"/><circle cx="8" cy="126" r="4.2" fill="#16a34a"/><circle cx="50" cy="144" r="4.2" fill="#16a34a"/><circle cx="22" cy="162" r="4.2" fill="#16a34a"/>
+        <circle cx="64" cy="180" r="4.2" fill="#16a34a"/><circle cx="36" cy="198" r="4.2" fill="#16a34a"/><circle cx="8" cy="216" r="4.2" fill="#16a34a"/><circle cx="50" cy="234" r="4.2" fill="#16a34a"/><circle cx="22" cy="252" r="4.2" fill="#16a34a"/>
+      </g>
+      <!-- Column 3 bubbles -->
+      <g transform="translate(196,0)">
+        <circle cx="36" cy="0" r="4.2" fill="#16a34a"/><circle cx="8" cy="18" r="4.2" fill="#16a34a"/><circle cx="50" cy="36" r="4.2" fill="#16a34a"/><circle cx="22" cy="54" r="4.2" fill="#16a34a"/><circle cx="36" cy="72" r="4.2" fill="#16a34a"/>
+        <circle cx="64" cy="90" r="4.2" fill="#16a34a"/><circle cx="8" cy="108" r="4.2" fill="#16a34a"/><circle cx="50" cy="126" r="4.2" fill="#16a34a"/><circle cx="22" cy="144" r="4.2" fill="#16a34a"/><circle cx="36" cy="162" r="4.2" fill="#16a34a"/>
+        <circle cx="8" cy="180" r="4.2" fill="#16a34a"/><circle cx="50" cy="198" r="4.2" fill="#16a34a"/><circle cx="22" cy="216" r="4.2" fill="#f59e0b"/><circle cx="50" cy="216" r="4.2" fill="#f59e0b"/>
+        <rect x="0" y="208" width="72" height="16" rx="3" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+        <circle cx="64" cy="234" r="4.2" fill="#16a34a"/><circle cx="36" cy="252" r="4.2" fill="#16a34a"/><circle cx="8" cy="270" r="4.2" fill="#16a34a"/>
+      </g>
+      <!-- Column 4 bubbles -->
+      <g transform="translate(294,0)">
+        <circle cx="8" cy="0" r="4.2" fill="#16a34a"/><circle cx="36" cy="18" r="4.2" fill="#16a34a"/><circle cx="64" cy="36" r="4.2" fill="#16a34a"/><circle cx="22" cy="54" r="4.2" fill="#16a34a"/><circle cx="50" cy="72" r="4.2" fill="#16a34a"/>
+        <circle cx="8" cy="90" r="4.2" fill="#16a34a"/><circle cx="36" cy="108" r="4.2" fill="#16a34a"/><circle cx="22" cy="126" r="4.2" fill="#16a34a"/><circle cx="64" cy="144" r="4.2" fill="#16a34a"/><circle cx="50" cy="162" r="4.2" fill="#16a34a"/>
+        <circle cx="8" cy="180" r="4.2" fill="#16a34a"/><circle cx="36" cy="198" r="4.2" fill="#16a34a"/><circle cx="50" cy="216" r="4.2" fill="#16a34a"/><circle cx="22" cy="234" r="4.2" fill="#16a34a"/><circle cx="64" cy="252" r="4.2" fill="#16a34a"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Panel: Real-time OMR Telemetry & Verification -->
+  <g filter="url(#sh2)">
+    <rect x="710" y="144" width="530" height="608" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="736" y="182" font-size="17" font-weight="700" fill="#0f172a">Canlı OMR Okuma Sonucu</text>
+    <text x="736" y="202" font-size="12" fill="#64748b">Web Worker · Tarayıcı içi anlık işleme (Sunucu yükü sıfır)</text>
+
+    <!-- Student Match Card -->
+    <rect x="736" y="220" width="478" height="92" rx="8" fill="#eff6fc" stroke="#bfdbfe"/>
+    <text x="756" y="246" font-size="11" font-weight="700" fill="#0067c0">EŞLEŞTİRİLEN ÖĞRENCİ</text>
+    <text x="756" y="274" font-size="18" font-weight="800" fill="#0f172a">Deniz Kaya</text>
+    <text x="756" y="296" font-size="12.5" fill="#475569">Öğrenci No: <tspan class="mono" font-weight="700">20260001</tspan> · Şube: 12-A · Kitapçık: A</text>
+    <rect x="1102" y="244" width="94" height="32" rx="6" fill="#16a34a"/>
+    <text x="1116" y="264" font-size="12" font-weight="700" fill="#fff">%99,4 Güven</text>
+
+    <!-- Metrics Row -->
+    <rect x="736" y="328" width="150" height="74" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="752" y="352" font-size="11" font-weight="600" fill="#64748b">İŞARETLİ SORU</text>
+    <text x="752" y="384" font-size="24" font-weight="800" fill="#0f172a">114 / 120</text>
+
+    <rect x="900" y="328" width="150" height="74" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="916" y="352" font-size="11" font-weight="600" fill="#64748b">KALİTE / NETLİK</text>
+    <text x="916" y="384" font-size="24" font-weight="800" fill="#16a34a">0,96</text>
+
+    <rect x="1064" y="328" width="150" height="74" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="1080" y="352" font-size="11" font-weight="600" fill="#92400e">ŞÜPHELİ / ÇİFT</text>
+    <text x="1080" y="384" font-size="24" font-weight="800" fill="#d97706">1 Soru</text>
+
+    <!-- Batch Progress -->
+    <text x="736" y="434" font-size="13" font-weight="700" fill="#0f172a">Toplu PDF Tarama İlerlemesi</text>
+    <text x="1136" y="434" font-size="13" font-weight="700" fill="#0067c0">50 / 50 (%100)</text>
+    <rect x="736" y="446" width="478" height="12" rx="6" fill="#e2e8f0"/>
+    <rect x="736" y="446" width="478" height="12" rx="6" fill="#0067c0"/>
+    <text x="736" y="476" font-size="11.5" fill="#64748b">Toplam süre: 6,4 saniye (sayfa başı 128 ms) · Çevrimdışı IndexedDB yedekli</text>
+
+    <!-- Flagged Item Review Box -->
+    <rect x="736" y="498" width="478" height="148" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.5"/>
+    <text x="756" y="524" font-size="13" font-weight="700" fill="#92400e">⚠ İnceleme Gerektiren İşaretleme (Matematik S.13)</text>
+    <text x="756" y="546" font-size="12" fill="#475569">İki şıkta yoğunluk tespit edildi: B (%68) ve D (%54). Tek tıkla düzeltin:</text>
+
+    <rect x="756" y="566" width="44" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="773" y="588" font-size="13" font-weight="700" fill="#334155">A</text>
+    <rect x="810" y="566" width="44" height="34" rx="6" fill="#0067c0"/><text x="827" y="588" font-size="13" font-weight="700" fill="#fff">B</text>
+    <rect x="864" y="566" width="44" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="881" y="588" font-size="13" font-weight="700" fill="#334155">C</text>
+    <rect x="918" y="566" width="44" height="34" rx="6" fill="#fef3c7" stroke="#f59e0b"/><text x="935" y="588" font-size="13" font-weight="700" fill="#92400e">D</text>
+    <rect x="972" y="566" width="44" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="989" y="588" font-size="13" font-weight="700" fill="#334155">E</text>
+    <rect x="1032" y="566" width="76" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="1055" y="588" font-size="12" font-weight="600" fill="#475569">Boş</text>
+    <text x="756" y="628" font-size="11" fill="#16a34a">✓ Seçim anında kaydedilir ve puanlama otomatik güncellenir.</text>
+
+    <!-- Bottom Action Buttons -->
+    <rect x="736" y="676" width="218" height="44" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="780" y="703" font-size="13" font-weight="600" fill="#334155">Kamera ile Yeni Form Ekle</text>
+    <rect x="970" y="676" width="244" height="44" rx="7" fill="#0067c0"/>
+    <text x="1008" y="703" font-size="13" font-weight="700" fill="#ffffff">50 Sonucu Kaydet &amp; Puanla →</text>
+  </g>
+</svg>

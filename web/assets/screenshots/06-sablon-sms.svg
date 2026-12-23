@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="OptikAnaliz Optik Form Şablonları ve KVKK SMS Merkezi Ekran Görüntüsü">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fb"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="sh6" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <style>text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif; }</style>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg6)"/>
+  <rect x="20" y="18" width="1240" height="764" rx="12" fill="#f9fafb" stroke="#d4dbe4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M32 18 H1248 A12 12 0 0 1 1260 30 V62 H20 V30 A12 12 0 0 1 32 18 Z" fill="#f3f3f3"/>
+  <line x1="20" y1="62" x2="1260" y2="62" stroke="#e2e6ec"/>
+  <rect x="40" y="28" width="24" height="24" rx="5" fill="#0067c0"/>
+  <text x="74" y="45" font-size="13" font-weight="700" fill="#1a1a1a">OptikAnaliz</text>
+  <text x="155" y="45" font-size="13" fill="#94a3b8">—</text>
+  <text x="172" y="45" font-size="13" font-weight="600" fill="#475569">Hazır Optik Form Şablonları &amp; KVKK Uyumlu SMS Paylaşım Merkezi</text>
+
+  <!-- Left Section: Optical Templates Grid -->
+  <text x="44" y="102" font-size="18" font-weight="800" fill="#0f172a">Resmi Sınavlara Uyumlu Optik Formlar</text>
+  <text x="44" y="122" font-size="12.5" fill="#64748b">Kişiselleştirilmiş öğrenci ad/numara kodlamalı toplu PDF baskı desteği</text>
+
+  <g filter="url(#sh6)">
+    <!-- Card 1: LGS -->
+    <rect x="44" y="142" width="364" height="170" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <rect x="64" y="160" width="54" height="24" rx="5" fill="#eff6fc"/><text x="78" y="176" font-size="11.5" font-weight="800" fill="#0067c0">LGS</text>
+    <text x="130" y="176" font-size="12" fill="#64748b">90 Soru · 4 Şıklı (A-D)</text>
+    <text x="64" y="206" font-size="15" font-weight="700" fill="#0f172a">LGS Standart Optik Formu</text>
+    <text x="64" y="226" font-size="11.5" fill="#475569">Türkçe (20), İnkılap (10), Din (10), İngilizce (10),</text>
+    <text x="64" y="242" font-size="11.5" fill="#475569">Matematik (20), Fen (20) — Her ders 1'den başlar.</text>
+    <rect x="64" y="264" width="150" height="32" rx="6" fill="#0067c0"/><text x="90" y="284" font-size="12" font-weight="600" fill="#fff">Boş PDF İndir</text>
+    <rect x="224" y="264" width="164" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="242" y="284" font-size="12" font-weight="600" fill="#334155">Sınıf Listesiyle Bas</text>
+
+    <!-- Card 2: TYT -->
+    <rect x="424" y="142" width="364" height="170" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <rect x="444" y="160" width="54" height="24" rx="5" fill="#0067c0"/><text x="458" y="176" font-size="11.5" font-weight="800" fill="#ffffff">TYT</text>
+    <text x="510" y="176" font-size="12" fill="#0067c0" font-weight="600">120 Soru · 5 Şıklı (A-E)</text>
+    <text x="444" y="206" font-size="15" font-weight="700" fill="#0f172a">TYT Standart Optik Formu</text>
+    <text x="444" y="226" font-size="11.5" fill="#475569">ÖSYM YKS 1. Oturum uyumlu: Türkçe (40),</text>
+    <text x="444" y="242" font-size="11.5" fill="#475569">Sosyal (20), Matematik (40), Fen (20).</text>
+    <rect x="444" y="264" width="150" height="32" rx="6" fill="#0067c0"/><text x="470" y="284" font-size="12" font-weight="600" fill="#fff">Boş PDF İndir</text>
+    <rect x="604" y="264" width="164" height="32" rx="6" fill="#eff6fc" stroke="#93c5fd"/><text x="622" y="284" font-size="12" font-weight="600" fill="#0067c0">Sınıf Listesiyle Bas</text>
+
+    <!-- Card 3: AYT -->
+    <rect x="44" y="330" width="364" height="170" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <rect x="64" y="348" width="54" height="24" rx="5" fill="#ecfdf5"/><text x="78" y="364" font-size="11.5" font-weight="800" fill="#059669">AYT</text>
+    <text x="130" y="364" font-size="12" fill="#64748b">160 Soru · 5 Şıklı (A-E)</text>
+    <text x="64" y="394" font-size="15" font-weight="700" fill="#0f172a">AYT Standart Optik Formu</text>
+    <text x="64" y="414" font-size="11.5" fill="#475569">Edebiyat-Sosyal 1 (40), Sosyal 2 (40),</text>
+    <text x="64" y="430" font-size="11.5" fill="#475569">Matematik (40), Fen Bilimleri (40) tam uyumlu.</text>
+    <rect x="64" y="452" width="150" height="32" rx="6" fill="#0067c0"/><text x="90" y="472" font-size="12" font-weight="600" fill="#fff">Boş PDF İndir</text>
+    <rect x="224" y="452" width="164" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="242" y="472" font-size="12" font-weight="600" fill="#334155">Sınıf Listesiyle Bas</text>
+
+    <!-- Card 4: KPSS -->
+    <rect x="424" y="330" width="364" height="170" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <rect x="444" y="348" width="60" height="24" rx="5" fill="#fef3c7"/><text x="456" y="364" font-size="11.5" font-weight="800" fill="#b45309">KPSS</text>
+    <text x="516" y="364" font-size="12" fill="#64748b">120 Soru · 5 Şıklı (GY-GK)</text>
+    <text x="444" y="394" font-size="15" font-weight="700" fill="#0f172a">KPSS Genel Yetenek / Kültür</text>
+    <text x="444" y="414" font-size="11.5" fill="#475569">Türkçe (30), Matematik (30), Tarih (27),</text>
+    <text x="444" y="430" font-size="11.5" fill="#475569">Coğrafya (18), Vatandaşlık (9), Güncel (6).</text>
+    <rect x="444" y="452" width="150" height="32" rx="6" fill="#0067c0"/><text x="470" y="472" font-size="12" font-weight="600" fill="#fff">Boş PDF İndir</text>
+    <rect x="604" y="452" width="164" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="622" y="472" font-size="12" font-weight="600" fill="#334155">Sınıf Listesiyle Bas</text>
+
+    <!-- Bottom Card: Custom 100Q + SMS Providers -->
+    <rect x="44" y="518" width="744" height="242" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="68" y="550" font-size="15" font-weight="700" fill="#0f172a">Okul Bazlı SMS Sağlayıcı Entegrasyonları (KVKK Uyumlu)</text>
+    <text x="68" y="570" font-size="12" fill="#64748b">Her okul kendi SMS aboneliğini AES-256 şifreli olarak bağlar. Toplu veya seçili öğrencilere tek tıkla gönderim.</text>
+
+    <rect x="68" y="592" width="164" height="62" rx="8" fill="#eff6fc" stroke="#0067c0" stroke-width="1.5"/>
+    <text x="86" y="620" font-size="14" font-weight="800" fill="#0067c0">Netgsm</text>
+    <text x="86" y="640" font-size="11" fill="#16a34a" font-weight="600">● Bağlı · DLR Aktif</text>
+
+    <rect x="246" y="592" width="164" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="264" y="620" font-size="14" font-weight="700" fill="#1e293b">İleti Merkezi</text>
+    <text x="264" y="640" font-size="11" fill="#64748b">REST API Hazır</text>
+
+    <rect x="424" y="592" width="164" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="442" y="620" font-size="14" font-weight="700" fill="#1e293b">VatanSMS</text>
+    <text x="442" y="640" font-size="11" fill="#64748b">REST API Hazır</text>
+
+    <rect x="602" y="592" width="164" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="620" y="620" font-size="14" font-weight="700" fill="#1e293b">Verimor</text>
+    <text x="620" y="640" font-size="11" fill="#64748b">REST API Hazır</text>
+
+    <rect x="68" y="672" width="698" height="66" rx="8" fill="#ecfdf5" stroke="#bbf7d0"/>
+    <text x="88" y="698" font-size="13" font-weight="700" fill="#166534">🔒 KVKK Güvenli Kısa Link Doğrulaması</text>
+    <text x="88" y="720" font-size="11.5" fill="#15803d">SMS içeriğinde kişisel puan bilgisi açık yazılmaz; öğrenci no son 4 hane veya doğum yılı doğrulamalı özel bağlantı gönderilir.</text>
+  </g>
+
+  <!-- Right Panel: Mobile SMS Preview Mockup -->
+  <g filter="url(#sh6)">
+    <rect x="822" y="96" width="416" height="664" rx="28" fill="#0f172a"/>
+    <rect x="838" y="114" width="384" height="628" rx="20" fill="#f8fafc"/>
+    <rect x="976" y="124" width="108" height="16" rx="8" fill="#0f172a"/>
+
+    <text x="944" y="170" font-size="14" font-weight="800" fill="#0f172a">ORNEKANADOLU</text>
+    <text x="972" y="186" font-size="11" fill="#64748b">SMS Mesajı · Şimdi</text>
+    <line x1="858" y1="202" x2="1202" y2="202" stroke="#e2e8f0"/>
+
+    <!-- Incoming SMS Bubble -->
+    <rect x="860" y="224" width="338" height="164" rx="14" fill="#e2e8f0"/>
+    <text x="880" y="252" font-size="13" font-weight="700" fill="#0f172a">Sayın Selin Kaya,</text>
+    <text x="880" y="276" font-size="12.5" fill="#1e293b">Deniz Kaya'nın 2. Kurumsal TYT</text>
+    <text x="880" y="296" font-size="12.5" fill="#1e293b">Deneme Sınavı karnesi yayınlandı.</text>
+    <text x="880" y="324" font-size="12.5" fill="#1e293b">Detaylı konu analizi ve PDF karne:</text>
+    <text x="880" y="348" font-size="12.5" font-weight="700" fill="#0067c0">https://optikanaliz.com/s/8K4M9P</text>
+    <text x="880" y="372" font-size="11" fill="#64748b">Örnek Anadolu Lisesi · KVKK Korumalı</text>
+
+    <!-- Opened Mobile Card Preview -->
+    <rect x="860" y="410" width="340" height="304" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="860" y="410" width="340" height="58" rx="14" fill="#0067c0"/>
+    <text x="880" y="438" font-size="13.5" font-weight="800" fill="#ffffff">Deniz Kaya · 12-A</text>
+    <text x="880" y="456" font-size="11" fill="#dbeafe">2. Kurumsal TYT Denemesi Sonucu</text>
+
+    <rect x="880" y="484" width="144" height="66" rx="8" fill="#eff6fc"/>
+    <text x="894" y="506" font-size="10.5" font-weight="600" fill="#64748b">TOPLAM NET</text>
+    <text x="894" y="536" font-size="24" font-weight="800" fill="#0067c0">88,25</text>
+
+    <rect x="1036" y="484" width="144" height="66" rx="8" fill="#ecfdf5"/>
+    <text x="1050" y="506" font-size="10.5" font-weight="600" fill="#64748b">OKUL SIRASI</text>
+    <text x="1050" y="536" font-size="24" font-weight="800" fill="#059669">4 / 50</text>
+
+    <text x="880" y="580" font-size="12" font-weight="700" fill="#334155">Türkçe: 33,00 Net  ·  Sosyal: 16,50 Net</text>
+    <text x="880" y="602" font-size="12" font-weight="700" fill="#334155">Matematik: 25,75 Net  ·  Fen: 13,00 Net</text>
+    <text x="880" y="630" font-size="11.5" fill="#16a34a" font-weight="600">✓ Önceki sınava göre +8,75 net yükseldi</text>
+
+    <rect x="880" y="652" width="300" height="40" rx="8" fill="#0067c0"/>
+    <text x="954" y="677" font-size="12.5" font-weight="700" fill="#ffffff">PDF Karneyi İndir</text>
+  </g>
+</svg>
