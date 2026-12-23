@@ -81,7 +81,7 @@ Yeni eğitim yılına geçerken öğrencileri tek tek taşımak yerine toplu sı
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınıflar ve Dersler](./siniflar-ve-dersler.md)
 - [SMS ve Paylaşım](./sms-ve-paylasim.md)
 - [Öğrenciler ve Veliler](./ogrenciler.md)

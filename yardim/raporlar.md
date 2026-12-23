@@ -64,6 +64,6 @@ Birden fazla deneme sınavının (ör. *1. TYT*, *2. TYT*, *3. TYT*) sonuçları
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınavlar (Analiz ve Bireysel Karne)](./sinavlar.md)
 - [SMS ve Paylaşım](./sms-ve-paylasim.md)

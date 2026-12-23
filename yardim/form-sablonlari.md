@@ -80,6 +80,6 @@ Sağ üstteki **Özel Şablon Çiz** butonuna tıklayarak kendi özel optik form
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınavlar (Kişiye Özel Form PDF ve OMR Tarama)](./sinavlar.md)
 - [Kazanımlar](./kazanimlar.md)

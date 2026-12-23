@@ -79,7 +79,7 @@ anahtar_kelimeler: sınıf, şube, ders, ders ekle, excel ders içe aktar, öğr
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Öğrenciler ve Veliler](./ogrenciler.md)
 - [Ayarlar (Eğitim Yılları & Sınıf Yükseltme)](./ayarlar.md)
 - [Sınavlar](./sinavlar.md)

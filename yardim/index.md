@@ -1,5 +1,5 @@
 ---
-dosya: yardim/genel.md
+dosya: yardim/index.md
 baslik: OptikAnaliz Genel Yardım ve Menü Yönlendirme Rehberi
 hedef: Yapay Zeka Destek Modülü Ana İndeks Dosyası
 surum: 1.0

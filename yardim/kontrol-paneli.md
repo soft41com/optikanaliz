@@ -69,7 +69,7 @@ Her rol kendi yetki kapsamına özel bir Kontrol Paneli görür:
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınavlar (6 Adımlı Süreç)](./sinavlar.md)
 - [Öğrenciler ve Veli Bağlama](./ogrenciler.md)
 - [Okullar ve Lisanslar](./okullar.md)

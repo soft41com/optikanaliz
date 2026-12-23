@@ -108,7 +108,7 @@ Her okul **kendi SMS aboneliğini** (Netgsm, VatanSMS, İleti Merkezi veya Verim
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınavlar (6. Adım Paylaşım)](./sinavlar.md)
 - [Öğrenciler (Veli Telefonları)](./ogrenciler.md)
 - [Ayarlar](./ayarlar.md)

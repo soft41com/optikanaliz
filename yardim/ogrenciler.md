@@ -84,7 +84,7 @@ OptikAnaliz'de veli tanımlama işlemi doğrudan öğrenci listesinin içinden y
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Giriş ve Çoklu Kurum](./giris-ve-oturum.md)
 - [Sınıflar ve Dersler](./siniflar-ve-dersler.md)
 - [Sınavlar (Kişiye Özel Optik Form PDF)](./sinavlar.md)

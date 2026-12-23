@@ -68,7 +68,7 @@ OptikAnaliz uygulamasında oturum açma işlemi **telefon numarası** ve **şifr
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Kontrol Paneli](./kontrol-paneli.md)
 - [Okullar ve Lisans Yönetimi (Süper Admin)](./okullar.md)
 - [Öğrenciler ve Veli Hesapları](./ogrenciler.md)

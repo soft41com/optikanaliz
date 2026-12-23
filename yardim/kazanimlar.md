@@ -61,6 +61,6 @@ Sayfanın üstünde **4 ana sınav başlığı** kartlar halinde yer alır:
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Sınavlar (Cevap Anahtarı ve Kazanım Analizi)](./sinavlar.md)
 - [Form Şablonları](./form-sablonlari.md)

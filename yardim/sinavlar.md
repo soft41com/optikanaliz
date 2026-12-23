@@ -151,7 +151,7 @@ Analiz sekmesi 3 derin görünümden oluşur:
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Form Şablonları](./form-sablonlari.md)
 - [Kazanımlar (LGS, TYT, AYT, KPSS)](./kazanimlar.md)
 - [SMS ve Paylaşım](./sms-ve-paylasim.md)

@@ -70,7 +70,7 @@ Bir okula teknik destek vermek, sınav veya ayar kontrolü yapmak için okul mü
 ---
 
 ## İlgili Yardım Dosyaları
-- [Genel Yardım ve Menü Haritası](./genel.md)
+- [Genel Yardım ve Menü Haritası](./index.md)
 - [Giriş ve Oturum Yönetimi](./giris-ve-oturum.md)
 - [Form Şablonları (Genel Sistem Şablonları)](./form-sablonlari.md)
 - [Kazanımlar (Sabit Katalog)](./kazanimlar.md)
